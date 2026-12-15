@@ -1,0 +1,38 @@
+EVERYONE PARTIES EXCEPT ONE KID - RENDER-READY STUDIO PACKAGE
+================================================================
+
+This package contains the complete, render-ready project for "Everyone Parties Except One Kid"
+(70 shots, 419 synced captions, 157 sound effects, 4,538 frames / 151.27 s).
+
+REQUIREMENTS ON YOUR COMPUTER
+-----------------------------
+- Node.js 18+ (https://nodejs.org)
+- GPU recommended (NVIDIA/AMD/Apple Silicon). With a GPU, rendering takes ~12 minutes.
+
+HOW TO RENDER THE FULL MP4
+--------------------------
+1. Unzip this file and open a terminal inside the `blocky-studio` folder.
+2. Install dependencies (first time only):
+   npm install
+
+3. Render the final MP4:
+   npx remotion render src/index.ts Final out/everyone-parties.mp4 --props=projects/everyone-parties/final.json --gl=angle --crf=16 --concurrency=2 --timeout=180000
+
+   (Note: If Remotion fails to fetch audio over localhost on your machine, add `--muted` to the
+   command above, then attach the pre-mixed audio with ffmpeg:
+   ffmpeg -i out/everyone-parties.mp4 -i public/audio/everyone-parties.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k out/everyone-parties_final.mp4)
+
+4. Output file:
+   out/everyone-parties.mp4 (720x960 portrait 9:16, 30 fps, H.264 + AAC)
+
+INCLUDED OUTPUTS
+----------------
+- projects/everyone-parties/final.json        (complete timeline & camera/caption/VFX data)
+- projects/everyone-parties/story.json        (editable shot script)
+- projects/everyone-parties/make_story.py     (shot generator script)
+- projects/everyone-parties/cast.json         (character designs)
+- projects/everyone-parties/beats.md          (beat table)
+- public/audio/everyone-parties.wav           (final mixed narration + music bed + 157 SFX)
+- out/everyone-parties_cast.png               (character sheet)
+- out/everyone-parties_faces.png              (expression sheet)
+- out/everyone-parties_storyboard.jpg         (70-shot storyboard)

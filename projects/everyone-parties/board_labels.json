@@ -1,0 +1,702 @@
+[
+ {
+  "n": 1,
+  "id": "01_aerial_open",
+  "t": 0,
+  "dur": 1.97,
+  "line": "In this world, every kid gets",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 5 %, pan/whip"
+ },
+ {
+  "n": 2,
+  "id": "02b_every_night",
+  "t": 1.97,
+  "dur": 1.17,
+  "line": "a party power at age",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 5 %, pan/whip"
+ },
+ {
+  "n": 3,
+  "id": "02_town_dancing",
+  "t": 3.13,
+  "dur": 3.97,
+  "line": "ten, and every night the whole town goes out dancing.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 4,
+  "id": "03_music_louder",
+  "t": 7.1,
+  "dur": 1.53,
+  "line": "You see, the louder the music",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 5,
+  "id": "03b_stronger_power",
+  "t": 8.63,
+  "dur": 2.63,
+  "line": "gets, the stronger your power grows.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 6,
+  "id": "04_fast_dancers",
+  "t": 11.27,
+  "dur": 2.93,
+  "line": "Fast dancers shoot bright sparks from their shoes.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 38 %"
+ },
+ {
+  "n": 7,
+  "id": "05_loud_singers",
+  "t": 14.2,
+  "dur": 3.03,
+  "line": "Loud singers can lift heavy trucks with a single note.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 8,
+  "id": "06_only_one_rule",
+  "t": 17.23,
+  "dur": 1.93,
+  "line": "And there's only one rule.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 9,
+  "id": "07_never_stop",
+  "t": 19.17,
+  "dur": 2.33,
+  "line": "Never stop moving when the beat drops.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 10,
+  "id": "08_weird_part",
+  "t": 21.5,
+  "dur": 1.8,
+  "line": "But here's the weird part.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 11,
+  "id": "09_flicker_three",
+  "t": 23.3,
+  "dur": 2.53,
+  "line": "Every party ends at midnight, and the street lights",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 12,
+  "id": "09b_before_music_stops",
+  "t": 25.83,
+  "dur": 2.83,
+  "line": "always flicker three times before the music stops.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 13,
+  "id": "10_nobody_knows",
+  "t": 28.67,
+  "dur": 2.63,
+  "line": "Nobody knows why.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 14,
+  "id": "11_never_goes_out",
+  "t": 31.3,
+  "dur": 2.87,
+  "line": "And me, I'm the only kid who never goes out.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 15,
+  "id": "12_no_party_power",
+  "t": 34.17,
+  "dur": 1.9,
+  "line": "I don't have a party power at all.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 16,
+  "id": "13_empty_yard_ball",
+  "t": 36.07,
+  "dur": 1.57,
+  "line": "Instead, I stay in the empty",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 15 %, pan/whip"
+ },
+ {
+  "n": 17,
+  "id": "13b_old_orange_ball",
+  "t": 37.63,
+  "dur": 2.4,
+  "line": "yard with an old orange basketball.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 14 %, pan/whip"
+ },
+ {
+  "n": 18,
+  "id": "14_dribble_catch",
+  "t": 40.03,
+  "dur": 1.97,
+  "line": "Dribble, catch, step.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 19,
+  "id": "15_huss_huss_huss",
+  "t": 42,
+  "dur": 1.77,
+  "line": "Huss, huss, huss.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 20,
+  "id": "16_shoes_squeak",
+  "t": 43.77,
+  "dur": 1.57,
+  "line": "My shoes squeak on the gravel",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 21,
+  "id": "16b_cheers_down_street",
+  "t": 45.33,
+  "dur": 2.5,
+  "line": "while everyone else cheers down the street.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 22,
+  "id": "17_best_dancer_toby",
+  "t": 47.83,
+  "dur": 2.1,
+  "line": "The best dancer in town is Toby.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 37 %"
+ },
+ {
+  "n": 23,
+  "id": "18_neon_kicks",
+  "t": 49.93,
+  "dur": 2.9,
+  "line": "His neon kicks light up three whole blocks.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %, pan/whip"
+ },
+ {
+  "n": 24,
+  "id": "19_boring_bounce_toby",
+  "t": 52.83,
+  "dur": 2.27,
+  "line": "He calls me Boring Bounce.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 25,
+  "id": "20_everyone_calls_me",
+  "t": 55.1,
+  "dur": 2.63,
+  "line": "Now everyone calls me Boring Bounce.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 26,
+  "id": "21_grandma_says",
+  "t": 57.73,
+  "dur": 2.1,
+  "line": "Grandma always says one thing.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 27,
+  "id": "22_real_rhythm_quote",
+  "t": 59.83,
+  "dur": 2.7,
+  "line": "\"Real rhythm doesn't need a speaker.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 28,
+  "id": "23_biggest_festival",
+  "t": 62.53,
+  "dur": 2.37,
+  "line": "Then came the biggest festival of the year.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 29,
+  "id": "24_five_hundred_kids",
+  "t": 64.9,
+  "dur": 2.07,
+  "line": "Five hundred kids packed the",
+  "look": "DUSK_MAGENTA",
+  "set": "fireCourtyard",
+  "camera": "medium, whip-in, push-in 33 %"
+ },
+ {
+  "n": 30,
+  "id": "24b_giant_speakers",
+  "t": 66.97,
+  "dur": 2.23,
+  "line": "main square under giant speakers.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireCourtyard",
+  "camera": "medium, whip-in, push-in 27 %"
+ },
+ {
+  "n": 31,
+  "id": "25_flickered_once",
+  "t": 69.2,
+  "dur": 3.23,
+  "line": "At eleven fifty-nine, the street lights flickered once.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 32,
+  "id": "26_twice",
+  "t": 72.43,
+  "dur": 0.93,
+  "line": "Twice.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 33,
+  "id": "27_three_times",
+  "t": 73.37,
+  "dur": 1.3,
+  "line": "Three times.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 34,
+  "id": "28_speaker_died",
+  "t": 74.67,
+  "dur": 2.37,
+  "line": "Then every speaker died.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 35,
+  "id": "29_thick_dark_fog",
+  "t": 77.03,
+  "dur": 1.93,
+  "line": "A thick dark fog rolled over",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 36,
+  "id": "29b_froze_stone",
+  "t": 78.97,
+  "dur": 2.23,
+  "line": "the square and froze the stone solid.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 37,
+  "id": "30_toby_tried",
+  "t": 81.2,
+  "dur": 2.33,
+  "line": "Toby tried to dance for sparks.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 37 %"
+ },
+ {
+  "n": 38,
+  "id": "31_toby_failed",
+  "t": 83.53,
+  "dur": 1.03,
+  "line": "It failed.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 39,
+  "id": "32_brie_tried",
+  "t": 84.57,
+  "dur": 1.6,
+  "line": "Brie tried to sing a high note.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 25 %"
+ },
+ {
+  "n": 40,
+  "id": "33_voice_cracked",
+  "t": 86.17,
+  "dur": 1.97,
+  "line": "Her voice cracked in the cold.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 41,
+  "id": "34_milo_tried",
+  "t": 88.13,
+  "dur": 1.4,
+  "line": "Milo tried to spin, and",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 37 %"
+ },
+ {
+  "n": 42,
+  "id": "34b_boots_froze",
+  "t": 89.53,
+  "dur": 1.9,
+  "line": "his boots froze to the ground.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 33 %"
+ },
+ {
+  "n": 43,
+  "id": "35_no_rhythm_left",
+  "t": 91.43,
+  "dur": 3.33,
+  "line": "Without the speakers, nobody had any rhythm left.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 44,
+  "id": "36_understood",
+  "t": 94.77,
+  "dur": 1.47,
+  "line": "That's when I understood.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 45,
+  "id": "37_never_from_music",
+  "t": 96.23,
+  "dur": 2.43,
+  "line": "The party powers never came from the music.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 46,
+  "id": "38_drained_grid",
+  "t": 98.67,
+  "dur": 2.73,
+  "line": "The speakers drained the town grid every midnight,",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 47,
+  "id": "38b_fog_only_waited",
+  "t": 101.4,
+  "dur": 2.87,
+  "line": "and the fog only waited for the beat to stop.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 48,
+  "id": "39_real_rhythm_reframe",
+  "t": 104.27,
+  "dur": 2.43,
+  "line": "Real rhythm doesn't need a speaker.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 49,
+  "id": "40_stepped_into_square",
+  "t": 106.7,
+  "dur": 1.2,
+  "line": "I stepped into the frozen",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 15 %, pan/whip"
+ },
+ {
+  "n": 50,
+  "id": "40b_old_orange_ball_act",
+  "t": 107.9,
+  "dur": 2.33,
+  "line": "square with my old orange ball.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 14 %, pan/whip"
+ },
+ {
+  "n": 51,
+  "id": "41_bounce",
+  "t": 110.23,
+  "dur": 0.93,
+  "line": "Bounce.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 52,
+  "id": "42_nothing_happened",
+  "t": 111.17,
+  "dur": 1.13,
+  "line": "Nothing happened.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 53,
+  "id": "43_shivering_staring",
+  "t": 112.3,
+  "dur": 3.23,
+  "line": "The whole town was shivering in the dark, staring.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 54,
+  "id": "44_planted_feet",
+  "t": 115.53,
+  "dur": 2.63,
+  "line": "I planted my feet and started my drill.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 55,
+  "id": "45_huss_one",
+  "t": 118.17,
+  "dur": 1.8,
+  "line": "Huss! One hard bounce",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 56,
+  "id": "45b_hit_frozen_stone",
+  "t": 119.97,
+  "dur": 1.5,
+  "line": "hit the frozen stone.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 17 %, shake"
+ },
+ {
+  "n": 57,
+  "id": "46_huss_two",
+  "t": 121.47,
+  "dur": 1.3,
+  "line": "Huss! A ring of",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 58,
+  "id": "46b_warm_light_shot",
+  "t": 122.77,
+  "dur": 2.27,
+  "line": "warm light shot under my shoes.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 17 %, shake"
+ },
+ {
+  "n": 59,
+  "id": "47_huss_triple",
+  "t": 125.03,
+  "dur": 1.6,
+  "line": "Huss, huss, huss!",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 60,
+  "id": "48_echoed_drum",
+  "t": 126.63,
+  "dur": 2.27,
+  "line": "Faster and faster, my dribble echoed",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 61,
+  "id": "48b_like_a_drum",
+  "t": 128.9,
+  "dur": 1.97,
+  "line": "off every wall like a drum.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 62,
+  "id": "49_crack_shatter",
+  "t": 130.87,
+  "dur": 2.33,
+  "line": "Crack! The ice shattered, and the dark",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 16 %, shake"
+ },
+ {
+  "n": 63,
+  "id": "49b_blew_back_sky",
+  "t": 133.2,
+  "dur": 2.43,
+  "line": "fog blew back into the night sky.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 16 %, shake"
+ },
+ {
+  "n": 64,
+  "id": "50_toby_looks",
+  "t": 135.63,
+  "dur": 2.77,
+  "line": "Toby looked at his glowing boots, then at me.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 65,
+  "id": "51_teach_me_that",
+  "t": 138.4,
+  "dur": 1.17,
+  "line": "\"Teach me that.\"",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 66,
+  "id": "52_checking_my_court",
+  "t": 139.57,
+  "dur": 1.4,
+  "line": "Now nobody throws a party",
+  "look": "PEACH_HIGHKEY",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 67,
+  "id": "52b_checking_court",
+  "t": 140.97,
+  "dur": 1.9,
+  "line": "without checking my court first.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 68,
+  "id": "53_neon_and_music",
+  "t": 142.87,
+  "dur": 2.7,
+  "line": "They still love their neon lights and loud music.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 69,
+  "id": "54_still_bounce_ball",
+  "t": 145.57,
+  "dur": 2.57,
+  "line": "And me, I still just bounce my ball.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 70,
+  "id": "55_boring_bounce_coda",
+  "t": 148.13,
+  "dur": 3.13,
+  "line": "Nobody called me Boring Bounce again.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ }
+]
