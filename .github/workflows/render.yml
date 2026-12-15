@@ -17,12 +17,24 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
       - name: Install FFmpeg and dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg
+          pip install numpy imageio-ffmpeg
           npm install
           npx remotion browser ensure
+
+      - name: Build final.json and mix audio
+        run: |
+          npx tsx scripts/build-video.ts projects/everyone-parties
+          mkdir -p public/audio
+          python3 scripts/mix_audio.py projects/everyone-parties/audio/narration.wav projects/everyone-parties/words.json public/audio/everyone-parties.wav --sounds projects/everyone-parties/sounds.json --sfx-dir sfx
 
       - name: Render video frames (muted)
         run: |
