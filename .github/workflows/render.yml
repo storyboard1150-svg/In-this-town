@@ -53,7 +53,7 @@ jobs:
           npx remotion render src/index.ts Final out/part.mp4 \
             --props=projects/everyone-parties/final.json \
             --frames=${{ matrix.frames }} \
-            --gl=swiftshader \
+            --gl=swangle \
             --crf=16 \
             --concurrency=2 \
             --timeout=180000 \
