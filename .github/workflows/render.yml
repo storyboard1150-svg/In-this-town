@@ -43,7 +43,7 @@ jobs:
             --props=projects/everyone-parties/final.json \
             --gl=swangle \
             --crf=16 \
-            --concurrency=4 \
+            --concurrency=2 \
             --timeout=180000 \
             --muted
 
