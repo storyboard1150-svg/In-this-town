@@ -6,7 +6,7 @@ on:
 jobs:
   render-chunks:
     runs-on: ubuntu-22.04
-    timeout-minutes: 60
+    timeout-minutes: 120
     strategy:
       fail-fast: true
       matrix:
@@ -50,12 +50,14 @@ jobs:
       - name: Render chunk ${{ matrix.idx }} (${{ matrix.frames }})
         run: |
           mkdir -p out
+          sed -i 's/samples: 4/samples: 0/' src/engine/post/pipeline.ts
+          sed -i 's/if (post.ao && post.ao.intensity > 0)/if (false)/' src/engine/post/pipeline.ts
           npx remotion render src/index.ts Final out/part.mp4 \
             --props=projects/everyone-parties/final.json \
             --frames=${{ matrix.frames }} \
             --gl=swangle \
             --crf=16 \
-            --concurrency=2 \
+            --concurrency=1 \
             --timeout=180000 \
             --muted
 
