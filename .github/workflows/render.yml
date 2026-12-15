@@ -4,9 +4,29 @@ on:
   workflow_dispatch:
 
 jobs:
-  render:
-    runs-on: ubuntu-latest
-    timeout-minutes: 360
+  render-chunks:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - idx: 0
+            frames: "0-567"
+          - idx: 1
+            frames: "568-1135"
+          - idx: 2
+            frames: "1136-1703"
+          - idx: 3
+            frames: "1704-2271"
+          - idx: 4
+            frames: "2272-2839"
+          - idx: 5
+            frames: "2840-3407"
+          - idx: 6
+            frames: "3408-3975"
+          - idx: 7
+            frames: "3976-4537"
 
     steps:
       - name: Checkout repository
@@ -17,39 +37,75 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Install FFmpeg and dependencies
+      - name: Install Chrome libs and dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg
-          pip install numpy imageio-ffmpeg
+          sudo apt-get install -y libnss3 libgbm1 libasound2 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libpango-1.0-0 libcairo2
           npm install
           npx remotion browser ensure
 
-      - name: Build final.json and mix audio
-        run: |
-          npx tsx scripts/build-video.ts projects/everyone-parties
-          mkdir -p public/audio
-          python3 scripts/mix_audio.py projects/everyone-parties/audio/narration.wav projects/everyone-parties/words.json public/audio/everyone-parties.wav --sounds projects/everyone-parties/sounds.json --sfx-dir sfx
+      - name: Build final.json
+        run: npx tsx scripts/build-video.ts projects/everyone-parties
 
-      - name: Render video frames (muted)
+      - name: Render chunk ${{ matrix.idx }} (${{ matrix.frames }})
         run: |
           mkdir -p out
-          npx remotion render src/index.ts Final out/video_muted.mp4 \
+          npx remotion render src/index.ts Final out/part.mp4 \
             --props=projects/everyone-parties/final.json \
-            --gl=swangle \
+            --frames=${{ matrix.frames }} \
+            --gl=swiftshader \
             --crf=16 \
             --concurrency=2 \
             --timeout=180000 \
             --muted
 
-      - name: Mux mixed audio (AAC 192k)
+      - name: Upload chunk ${{ matrix.idx }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.idx }}
+          path: out/part.mp4
+          retention-days: 1
+
+  merge:
+    needs: render-chunks
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js & Python
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg and mix audio
         run: |
-          ffmpeg -y -i out/video_muted.mp4 -i public/audio/everyone-parties.wav \
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install numpy imageio-ffmpeg
+          npm install
+          npx tsx scripts/build-video.ts projects/everyone-parties
+          mkdir -p public/audio
+          python3 scripts/mix_audio.py projects/everyone-parties/audio/narration.wav projects/everyone-parties/words.json public/audio/everyone-parties.wav --sounds projects/everyone-parties/sounds.json --sfx-dir sfx
+
+      - name: Download all chunks
+        uses: actions/download-artifact@v4
+        with:
+          path: chunks
+
+      - name: Merge chunks and mux audio
+        run: |
+          mkdir -p out
+          for i in 0 1 2 3 4 5 6 7; do
+            echo "file '$PWD/chunks/chunk-$i/part.mp4'" >> concat.txt
+          done
+          ffmpeg -y -f concat -safe 0 -i concat.txt -i public/audio/everyone-parties.wav \
             -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k \
             out/everyone-parties.mp4
 
