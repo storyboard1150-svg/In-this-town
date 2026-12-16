@@ -52,8 +52,7 @@ jobs:
       - name: Patch pipeline.ts for fast CPU software render
         run: |
           sed -i 's/samples: [0-9]*/samples: 0/g' src/engine/post/pipeline.ts
-          sed -i 's/new GTAOPass(/\/\/ new GTAOPass(/g' src/engine/post/pipeline.ts
-          sed -i 's/composer.addPass(gtao)/\/\/ composer.addPass(gtao)/g' src/engine/post/pipeline.ts
+          sed -i 's/if (post.ao && post.ao.intensity > 0)/if (false \&\& post.ao \&\& post.ao.intensity > 0)/g' src/engine/post/pipeline.ts
 
       - name: Build final.json
         run: npx tsx scripts/build-video.ts projects/shadow-pet
