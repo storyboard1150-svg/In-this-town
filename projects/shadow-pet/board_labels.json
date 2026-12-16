@@ -1,0 +1,452 @@
+[
+ {
+  "n": 1,
+  "id": "s01_town_open",
+  "t": 0,
+  "dur": 4,
+  "line": "In this world, every person gets a shadow pet.",
+  "look": "DAY_SUN",
+  "set": "waterCourtyard",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 2,
+  "id": "s02_street_law",
+  "t": 4,
+  "dur": 3.13,
+  "line": "You see, your shadow doesn't just follow your feet.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 3,
+  "id": "s03_guards_you",
+  "t": 7.13,
+  "dur": 2.43,
+  "line": "It wakes up. It guards you.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 4,
+  "id": "s04_fierce_wolf",
+  "t": 9.57,
+  "dur": 2.6,
+  "line": "If you are fierce, you get a shadow wolf.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 5,
+  "id": "s05_fast_hawk",
+  "t": 12.17,
+  "dur": 3.27,
+  "line": "If you are fast, a shadow hawk rides your shoulder.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, whip-in, push-in 35 %"
+ },
+ {
+  "n": 6,
+  "id": "s06_baker_bear",
+  "t": 15.43,
+  "dur": 3.27,
+  "line": "Even the baker has a bear for heavy flour sacks.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 7,
+  "id": "s07_jude_intro",
+  "t": 18.7,
+  "dur": 2.83,
+  "line": "And me? My name is Jude.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 8,
+  "id": "s08_no_wolf_hawk",
+  "t": 21.53,
+  "dur": 3.13,
+  "line": "My shadow is no wolf. It is not a hawk.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 9,
+  "id": "s09_paper_moth",
+  "t": 24.67,
+  "dur": 2.27,
+  "line": "It is a tiny paper moth.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 10,
+  "id": "s10_cannot_bite",
+  "t": 26.93,
+  "dur": 1.97,
+  "line": "It cannot bite. It cannot roar.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 11,
+  "id": "s11_flutters_flat",
+  "t": 28.9,
+  "dur": 4.73,
+  "line": "It just flutters flat against the pavement whenever a breeze blows past.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 12,
+  "id": "s12_school_wide",
+  "t": 33.63,
+  "dur": 2.57,
+  "line": "At school, everyone showed off.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 13,
+  "id": "s13_cole_wolf_bark",
+  "t": 36.2,
+  "dur": 3.17,
+  "line": "Cole's shadow wolf barked at my ankles every morning.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 14,
+  "id": "s14_nora_hawk_tray",
+  "t": 39.37,
+  "dur": 3.77,
+  "line": "Nora's hawk swooped down and tipped my lunch tray onto the grass.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 15,
+  "id": "s15_moth_boy_yell",
+  "t": 43.13,
+  "dur": 3.9,
+  "line": "\"Watch out, Moth-Boy!\" Cole yelled. \"Don't blow away!\"",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 16,
+  "id": "s16_uncle_ben",
+  "t": 47.03,
+  "dur": 4.1,
+  "line": "Only Uncle Ben didn't laugh. He fixed lanterns by the river.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 17,
+  "id": "s17_flat_things",
+  "t": 51.13,
+  "dur": 4.7,
+  "line": "He tapped my shoulder and smiled. \"Flat things slip through cracks, Jude.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 18,
+  "id": "s18_glass_bridge_fair",
+  "t": 55.83,
+  "dur": 5.17,
+  "line": "Then one Friday night, the whole town crossed the Glass Bridge for the lantern fair.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 19,
+  "id": "s19_paper_lamps",
+  "t": 61,
+  "dur": 2.47,
+  "line": "Bright paper lamps hung over the rails.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 20,
+  "id": "s20_river_below",
+  "t": 63.47,
+  "dur": 2.67,
+  "line": "The river below looked deep and cold.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 21,
+  "id": "s21_power_boom",
+  "t": 66.13,
+  "dur": 3.07,
+  "line": "Suddenly, a loud boom shook the power station.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 15 %, shake"
+ },
+ {
+  "n": 22,
+  "id": "s22_lights_out",
+  "t": 69.2,
+  "dur": 3.8,
+  "line": "Pop, pop, pop! Every streetlight on the bridge went black.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 23,
+  "id": "s23_no_light",
+  "t": 73,
+  "dur": 2.83,
+  "line": "Without light, shadow pets cannot stand.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 24,
+  "id": "s24_wolf_melted",
+  "t": 75.83,
+  "dur": 2.2,
+  "line": "Cole's wolf melted into the floor.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 25,
+  "id": "s25_hawk_vanished",
+  "t": 78.03,
+  "dur": 2.1,
+  "line": "Nora's hawk vanished in a blink.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 26,
+  "id": "s26_crowd_panic",
+  "t": 80.13,
+  "dur": 3.27,
+  "line": "Panic hit the crowd. People tripped and shouted in the dark.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 27,
+  "id": "s27_rail_snapped",
+  "t": 83.4,
+  "dur": 3.27,
+  "line": "Near the center, a glass rail snapped.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 28,
+  "id": "s28_pip_slipped",
+  "t": 86.67,
+  "dur": 4.07,
+  "line": "Little Pip slipped through the gap onto a narrow steel beam above the water.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 29,
+  "id": "s29_clung_iron",
+  "t": 90.73,
+  "dur": 1.83,
+  "line": "He clung to the cold iron.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 30,
+  "id": "s30_tight_grate",
+  "t": 92.57,
+  "dur": 2.47,
+  "line": "Nobody could reach him through the tight metal grate.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 31,
+  "id": "s31_heavy_beasts_flat",
+  "t": 95.03,
+  "dur": 3.43,
+  "line": "And nobody had enough light to wake a heavy wolf or bear.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 32,
+  "id": "s32_brass_lighter",
+  "t": 98.47,
+  "dur": 3.37,
+  "line": "I reached into my coat pocket and pulled out a brass lighter.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 33,
+  "id": "s33_flick_flame",
+  "t": 101.83,
+  "dur": 3.23,
+  "line": "Flick! One tiny flame danced in the wind.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 34,
+  "id": "s34_too_weak_beasts",
+  "t": 105.07,
+  "dur": 4.6,
+  "line": "It was too weak for a giant beast. Their shadows stayed flat on the stone.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 35,
+  "id": "s35_only_needs_spark",
+  "t": 109.67,
+  "dur": 2.3,
+  "line": "But a paper moth only needs a spark.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 36,
+  "id": "s36_moth_peeled_off",
+  "t": 111.97,
+  "dur": 5.17,
+  "line": "My moth peeled off the deck. Flat things slip through cracks, Jude.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 37,
+  "id": "s37_glowed_under_pip",
+  "t": 117.13,
+  "dur": 5.73,
+  "line": "It slipped between the iron bars, stretched its wide white wings, and glowed beneath Pip's boots.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 38,
+  "id": "s38_follow_wings",
+  "t": 122.87,
+  "dur": 2.5,
+  "line": "\"Follow the wings!\" I shouted down.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 39,
+  "id": "s39_pip_climbs",
+  "t": 125.37,
+  "dur": 2.4,
+  "line": "Pip climbed up the beam step by step.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 40,
+  "id": "s40_pulled_safe",
+  "t": 127.77,
+  "dur": 3.07,
+  "line": "I grabbed his jacket and pulled him onto the bridge.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 41,
+  "id": "s41_generators_on",
+  "t": 130.83,
+  "dur": 3.6,
+  "line": "Just then, the backup generators roared back on.",
+  "look": "PEACH_HIGHKEY",
+  "set": "waterCourtyard",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 42,
+  "id": "s42_gold_light",
+  "t": 134.43,
+  "dur": 2.03,
+  "line": "Gold light flooded the crowd.",
+  "look": "PEACH_HIGHKEY",
+  "set": "waterCourtyard",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 43,
+  "id": "s43_cole_stares",
+  "t": 136.47,
+  "dur": 3.27,
+  "line": "Cole stared at my tiny moth resting by my shoes.",
+  "look": "PEACH_HIGHKEY",
+  "set": "waterCourtyard",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 44,
+  "id": "s44_no_more_mothboy",
+  "t": 139.73,
+  "dur": 2.37,
+  "line": "Nobody called me Moth-Boy again.",
+  "look": "PEACH_HIGHKEY",
+  "set": "waterCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 45,
+  "id": "s45_coda_closer",
+  "t": 142.1,
+  "dur": 4.73,
+  "line": "Now when streetlights flicker at dusk, everyone walks closer to me.",
+  "look": "PEACH_HIGHKEY",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %"
+ }
+]
