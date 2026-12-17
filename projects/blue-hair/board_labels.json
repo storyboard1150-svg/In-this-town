@@ -1,0 +1,282 @@
+[
+ {
+  "n": 1,
+  "id": "s01_open_bridge",
+  "t": 0,
+  "dur": 3.73,
+  "line": "In this world, every lie turns your hair blue.",
+  "look": "DAY_SUN",
+  "set": "winterBridge",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 2,
+  "id": "s02_hair_keeps_score",
+  "t": 3.73,
+  "dur": 4.13,
+  "line": "You see, hair keeps score. Every single word counts.",
+  "look": "DAY_SUN",
+  "set": "winterBridge",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 3,
+  "id": "s03_pale_sky_streak",
+  "t": 7.87,
+  "dur": 3.37,
+  "line": "A tiny white lie leaves a pale sky streak.",
+  "look": "DAY_SUN",
+  "set": "winterBridge",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 4,
+  "id": "s04_cruel_lie_navy",
+  "t": 11.23,
+  "dur": 3.23,
+  "line": "A cruel lie stains your whole head navy.",
+  "look": "DAY_SUN",
+  "set": "winterBridge",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 5,
+  "id": "s05_honest_folks",
+  "t": 14.47,
+  "dur": 3.5,
+  "line": "Honest folks keep neat brown, gold, or black hair.",
+  "look": "DAY_SUN",
+  "set": "winterBridge",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 6,
+  "id": "s06_tess_intro",
+  "t": 17.97,
+  "dur": 3.63,
+  "line": "And me? My name is Tess. Mine isn't sky blue.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "s07_midnight_cobalt",
+  "t": 21.6,
+  "dur": 5.33,
+  "line": "It's deep midnight cobalt. Root to tip. It glows under every streetlight.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 8,
+  "id": "s08_nobody_bluer",
+  "t": 26.93,
+  "dur": 3.07,
+  "line": "Nobody in town is bluer.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 9,
+  "id": "s09_school_stared",
+  "t": 30,
+  "dur": 5.33,
+  "line": "At school, everyone stared. Derek laughed and touched his plain brown curls.",
+  "look": "DAY_SUN",
+  "set": "winterBridge",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 10,
+  "id": "s10_derek_locker",
+  "t": 35.33,
+  "dur": 2.57,
+  "line": "He slammed his locker and pointed right at me.",
+  "look": "DAY_SUN",
+  "set": "winterBridge",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 11,
+  "id": "s11_watch_out_indigo",
+  "t": 37.9,
+  "dur": 4.4,
+  "line": "\"Watch out for Indigo!\" Derek yelled. \"She can't stay honest!\"",
+  "look": "DAY_SUN",
+  "set": "winterBridge",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 12,
+  "id": "s12_sam_barber_open",
+  "t": 42.3,
+  "dur": 4.77,
+  "line": "Only Sam the barber stayed kind. He trimmed my bangs by the warm window.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "barberShop",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 13,
+  "id": "s13_sam_quote",
+  "t": 47.07,
+  "dur": 4.33,
+  "line": "He smiled softly. \"Some blue hides a heavy heart, Tess.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "barberShop",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 14,
+  "id": "s14_snowy_bridge_fair",
+  "t": 51.4,
+  "dur": 4.97,
+  "line": "Then one snowy Friday evening, the whole town met at the park bridge for cocoa.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 15,
+  "id": "s15_warm_lamps_scarves",
+  "t": 56.37,
+  "dur": 4.83,
+  "line": "Warm paper lamps glowed above the snowbanks. Everyone wore thick scarves.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 16,
+  "id": "s16_owen_slips_past",
+  "t": 61.2,
+  "dur": 4.07,
+  "line": "Suddenly, my little brother Owen slipped past the crowd. Hey, hey, hey!",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 17,
+  "id": "s17_bolted_icy_steps",
+  "t": 65.27,
+  "dur": 2.9,
+  "line": "He bolted down the icy steps toward the dark trees.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 18,
+  "id": "s18_tess_derek_chase",
+  "t": 68.17,
+  "dur": 6.67,
+  "line": "I ran after him through the snow. Derek followed with half the town. He shouted that I probably hid Owen's mittens again.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 19,
+  "id": "s19_owen_torn_collar",
+  "t": 74.83,
+  "dur": 6.43,
+  "line": "By the stone pier, Owen knelt beside the river rail. He held a tiny torn collar. His hands shook.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 20,
+  "id": "s20_owen_asks_biscuit",
+  "t": 81.27,
+  "dur": 4.73,
+  "line": "He looked up with wet eyes. \"Tess, why hasn't Biscuit come back?\"",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 21,
+  "id": "s21_crowd_silent",
+  "t": 86,
+  "dur": 3.13,
+  "line": "My throat went tight. The crowd went silent.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 22,
+  "id": "s22_summer_memory_biscuit",
+  "t": 89.13,
+  "dur": 5.83,
+  "line": "For six months, Owen cried every night. Our old dog had vanished in a summer storm.",
+  "look": "PEACH_HIGHKEY",
+  "set": "winterBridge",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 23,
+  "id": "s23_morning_lies_darker",
+  "t": 94.97,
+  "dur": 9.67,
+  "line": "Every morning, I smiled at him. I told him Biscuit moved to a sunny farm. I told him Biscuit would visit soon. And every morning, my hair grew one shade darker.",
+  "look": "PEACH_HIGHKEY",
+  "set": "winterBridge",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 24,
+  "id": "s24_callback_hug_owen",
+  "t": 104.63,
+  "dur": 5.7,
+  "line": "Some blue hides a heavy heart, Tess. I knelt in the snow. I hugged Owen tight.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 25,
+  "id": "s25_tess_truth",
+  "t": 110.33,
+  "dur": 6.7,
+  "line": "\"I'm sorry, buddy,\" I whispered. \"Biscuit isn't coming back. I only lied because I loved your smile.\"",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 26,
+  "id": "s26_hair_stays_cobalt",
+  "t": 117.03,
+  "dur": 7.03,
+  "line": "Silence hit the bridge. Nobody breathed. My hair stayed cobalt. Truth never erases old blue.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 27,
+  "id": "s27_owen_smiles_back",
+  "t": 124.07,
+  "dur": 7.73,
+  "line": "But Owen wiped his cheeks. He smiled right back. He squeezed my hand and patted my bangs. \"I like the blue,\" he said.",
+  "look": "DUSK_MAGENTA",
+  "set": "winterBridge",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 28,
+  "id": "s28_final_coda_square",
+  "t": 131.8,
+  "dur": 6.5,
+  "line": "Nobody called me Indigo again. Now when I cross the town square, people smile at my blue hair.",
+  "look": "PEACH_HIGHKEY",
+  "set": "winterBridge",
+  "camera": "medium, push-in 10 %"
+ }
+]

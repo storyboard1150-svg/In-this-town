@@ -1,0 +1,4786 @@
+{
+  "title": "Every Lie Turns Your Hair Blue",
+  "fps": 30,
+  "width": 720,
+  "height": 960,
+  "shots": [
+    {
+      "id": "s01_open_bridge",
+      "frames": 112,
+      "set": "winterBridge",
+      "look": "DAY_SUN",
+      "actors": [
+        {
+          "character": "crowd_a",
+          "pos": [
+            -3.8,
+            -0.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happyArcs"
+            }
+          ],
+          "yaw": 20,
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "to": [
+            -2.0,
+            1.5
+          ]
+        },
+        {
+          "character": "crowd_c",
+          "pos": [
+            2.2,
+            -1.0
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            }
+          ],
+          "yaw": -20,
+          "clips": [
+            {
+              "clip": "wave",
+              "at": 0
+            }
+          ]
+        },
+        {
+          "character": "crowd_b",
+          "pos": [
+            5.5,
+            -2.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": -35
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -4.48,
+              5.8,
+              16.75
+            ],
+            "target": [
+              0,
+              3.5,
+              -1.2
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -3.85,
+              5.51,
+              14.24
+            ],
+            "target": [
+              0,
+              3.5,
+              -1.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true,
+        "showCocoa": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d84b8",
+          "horizon": "#d6e4f2",
+          "gradientHeight": 0.42,
+          "haze": "#dce7f4",
+          "hazeHeight": 0.04,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#b6c5d9",
+          "cloudCover": 0.35,
+          "cloudScale": 1.1,
+          "cloudSeed": 4
+        },
+        "fog": {
+          "color": "#cfddeb",
+          "density": 0.0038
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#eef4fc",
+            "ground": "#7c8899",
+            "intensity": 1.35
+          },
+          "key": {
+            "color": "#fff4e6",
+            "intensity": 2.15,
+            "from": [
+              -0.6,
+              0.72,
+              0.65
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.02,
+          "bloom": {
+            "strength": 0.16,
+            "radius": 0.5,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.9
+          },
+          "grade": {
+            "saturation": 1.08,
+            "contrast": 1.04,
+            "lift": [
+              0.0,
+              0.0,
+              0.01
+            ],
+            "gain": [
+              1.0,
+              1.0,
+              1.02
+            ],
+            "gamma": 1.0,
+            "vignette": 0.08
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "whoosh_air",
+          "at": 2,
+          "gain": -6
+        },
+        {
+          "type": "pop_soft_in",
+          "word": 6
+        }
+      ]
+    },
+    {
+      "id": "s02_hair_keeps_score",
+      "frames": 124,
+      "set": "winterBridge",
+      "look": "DAY_SUN",
+      "actors": [
+        {
+          "character": "crowd_c",
+          "pos": [
+            1.8,
+            -0.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "neutralTalk"
+            },
+            {
+              "f": 28,
+              "v": "smug"
+            }
+          ],
+          "yaw": 12,
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 14
+            }
+          ]
+        },
+        {
+          "character": "crowd_a",
+          "pos": [
+            -2.5,
+            -1.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happyArcs"
+            }
+          ],
+          "yaw": 25
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              4.52,
+              4.6,
+              11.33
+            ],
+            "target": [
+              1.5,
+              3.8,
+              -0.8
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              4.16,
+              4.6,
+              9.87
+            ],
+            "target": [
+              1.5,
+              3.8,
+              -0.8
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 9,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d84b8",
+          "horizon": "#d6e4f2",
+          "gradientHeight": 0.42,
+          "haze": "#dce7f4",
+          "hazeHeight": 0.04,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#b6c5d9",
+          "cloudCover": 0.35,
+          "cloudScale": 1.1,
+          "cloudSeed": 4
+        },
+        "fog": {
+          "color": "#cfddeb",
+          "density": 0.0038
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#eef4fc",
+            "ground": "#7c8899",
+            "intensity": 1.35
+          },
+          "key": {
+            "color": "#fff4e6",
+            "intensity": 2.15,
+            "from": [
+              -0.6,
+              0.72,
+              0.65
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.02,
+          "bloom": {
+            "strength": 0.16,
+            "radius": 0.5,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.9
+          },
+          "grade": {
+            "saturation": 1.08,
+            "contrast": 1.04,
+            "lift": [
+              0.0,
+              0.0,
+              0.01
+            ],
+            "gain": [
+              1.0,
+              1.0,
+              1.02
+            ],
+            "gamma": 1.0,
+            "vignette": 0.08
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "pop_soft",
+          "word": 12
+        }
+      ]
+    },
+    {
+      "id": "s03_pale_sky_streak",
+      "frames": 101,
+      "set": "winterBridge",
+      "look": "DAY_SUN",
+      "actors": [
+        {
+          "character": "crowd_c",
+          "pos": [
+            1.8,
+            -0.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "f": 26,
+              "v": "worried"
+            }
+          ],
+          "yaw": -8,
+          "look": [
+            0.02,
+            -0.02
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.38,
+              4.75,
+              7.28
+            ],
+            "target": [
+              1.8,
+              4.65,
+              -0.8
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.48,
+              4.75,
+              6.71
+            ],
+            "target": [
+              1.8,
+              4.65,
+              -0.8
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 18,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d84b8",
+          "horizon": "#d6e4f2",
+          "gradientHeight": 0.42,
+          "haze": "#dce7f4",
+          "hazeHeight": 0.04,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#b6c5d9",
+          "cloudCover": 0.35,
+          "cloudScale": 1.1,
+          "cloudSeed": 4
+        },
+        "fog": {
+          "color": "#cfddeb",
+          "density": 0.0038
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#eef4fc",
+            "ground": "#7c8899",
+            "intensity": 1.35
+          },
+          "key": {
+            "color": "#fff4e6",
+            "intensity": 2.15,
+            "from": [
+              -0.6,
+              0.72,
+              0.65
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.02,
+          "bloom": {
+            "strength": 0.16,
+            "radius": 0.5,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.9
+          },
+          "grade": {
+            "saturation": 1.08,
+            "contrast": 1.04,
+            "lift": [
+              0.0,
+              0.0,
+              0.01
+            ],
+            "gain": [
+              1.0,
+              1.0,
+              1.02
+            ],
+            "gamma": 1.0,
+            "vignette": 0.08
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "pop_b",
+          "word": 24
+        }
+      ]
+    },
+    {
+      "id": "s04_cruel_lie_navy",
+      "frames": 97,
+      "set": "winterBridge",
+      "look": "DAY_SUN",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0,
+            0
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "deadpan"
+            },
+            {
+              "f": 28,
+              "v": "worried"
+            }
+          ],
+          "yaw": 12,
+          "look": [
+            -0.02,
+            0
+          ]
+        },
+        {
+          "character": "crowd_a",
+          "pos": [
+            -4.2,
+            -2.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryFrown"
+            }
+          ],
+          "yaw": 35
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              2.49,
+              4.6,
+              11.74
+            ],
+            "target": [
+              0,
+              3.8,
+              0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              2.17,
+              4.6,
+              10.21
+            ],
+            "target": [
+              0,
+              3.8,
+              0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 27,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d84b8",
+          "horizon": "#d6e4f2",
+          "gradientHeight": 0.42,
+          "haze": "#dce7f4",
+          "hazeHeight": 0.04,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#b6c5d9",
+          "cloudCover": 0.35,
+          "cloudScale": 1.1,
+          "cloudSeed": 4
+        },
+        "fog": {
+          "color": "#cfddeb",
+          "density": 0.0038
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#eef4fc",
+            "ground": "#7c8899",
+            "intensity": 1.35
+          },
+          "key": {
+            "color": "#fff4e6",
+            "intensity": 2.15,
+            "from": [
+              -0.6,
+              0.72,
+              0.65
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.02,
+          "bloom": {
+            "strength": 0.16,
+            "radius": 0.5,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.9
+          },
+          "grade": {
+            "saturation": 1.08,
+            "contrast": 1.04,
+            "lift": [
+              0.0,
+              0.0,
+              0.01
+            ],
+            "gain": [
+              1.0,
+              1.0,
+              1.02
+            ],
+            "gamma": 1.0,
+            "vignette": 0.08
+          }
+        }
+      },
+      "sound": "hit"
+    },
+    {
+      "id": "s05_honest_folks",
+      "frames": 105,
+      "set": "winterBridge",
+      "look": "DAY_SUN",
+      "actors": [
+        {
+          "character": "crowd_a",
+          "pos": [
+            -3.0,
+            -0.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": 18,
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "to": [
+            -1.2,
+            1.0
+          ]
+        },
+        {
+          "character": "crowd_b",
+          "pos": [
+            0.5,
+            -1.0
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "dotSmile"
+            }
+          ],
+          "yaw": 0,
+          "clips": [
+            {
+              "clip": "wave",
+              "at": 0
+            }
+          ]
+        },
+        {
+          "character": "derek",
+          "pos": [
+            4.2,
+            -0.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            }
+          ],
+          "yaw": -20
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -2.44,
+              5.5,
+              16.33
+            ],
+            "target": [
+              0,
+              3.6,
+              -1.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -2.14,
+              5.22,
+              14.25
+            ],
+            "target": [
+              0,
+              3.6,
+              -1.0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 35,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d84b8",
+          "horizon": "#d6e4f2",
+          "gradientHeight": 0.42,
+          "haze": "#dce7f4",
+          "hazeHeight": 0.04,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#b6c5d9",
+          "cloudCover": 0.35,
+          "cloudScale": 1.1,
+          "cloudSeed": 4
+        },
+        "fog": {
+          "color": "#cfddeb",
+          "density": 0.0038
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#eef4fc",
+            "ground": "#7c8899",
+            "intensity": 1.35
+          },
+          "key": {
+            "color": "#fff4e6",
+            "intensity": 2.15,
+            "from": [
+              -0.6,
+              0.72,
+              0.65
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.02,
+          "bloom": {
+            "strength": 0.16,
+            "radius": 0.5,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.9
+          },
+          "grade": {
+            "saturation": 1.08,
+            "contrast": 1.04,
+            "lift": [
+              0.0,
+              0.0,
+              0.01
+            ],
+            "gain": [
+              1.0,
+              1.0,
+              1.02
+            ],
+            "gamma": 1.0,
+            "vignette": 0.08
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "pop_c",
+          "word": 38
+        }
+      ]
+    },
+    {
+      "id": "s06_tess_intro",
+      "frames": 109,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0,
+            0
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "neutralTalk"
+            },
+            {
+              "f": 32,
+              "v": "deadpan"
+            }
+          ],
+          "yaw": 8,
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "word": 44
+            }
+          ],
+          "talk": [
+            44,
+            53
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              1.14,
+              4.75,
+              8.12
+            ],
+            "target": [
+              0,
+              4.65,
+              0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              1.06,
+              4.75,
+              7.55
+            ],
+            "target": [
+              0,
+              4.65,
+              0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 44,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#2b3966",
+          "horizon": "#f0a986",
+          "gradientHeight": 0.42,
+          "haze": "#e8b395",
+          "hazeHeight": 0.05,
+          "cloudLight": "#ffe1c4",
+          "cloudDark": "#947899",
+          "cloudCover": 0.34,
+          "cloudScale": 1.1,
+          "cloudSeed": 7
+        },
+        "fog": {
+          "color": "#c9a49c",
+          "density": 0.0042
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#f5cbb0",
+            "ground": "#3f4659",
+            "intensity": 1.15
+          },
+          "key": {
+            "color": "#ffd29e",
+            "intensity": 2.05,
+            "from": [
+              -0.6,
+              0.58,
+              0.72
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.04,
+          "bloom": {
+            "strength": 0.2,
+            "radius": 0.55,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.12,
+            "contrast": 1.05,
+            "lift": [
+              0.01,
+              0.01,
+              0.02
+            ],
+            "gain": [
+              1.04,
+              1.0,
+              0.95
+            ],
+            "gamma": 1.0,
+            "vignette": 0.12
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "bell_pop",
+          "word": 49
+        }
+      ]
+    },
+    {
+      "id": "s07_midnight_cobalt",
+      "frames": 160,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0,
+            0
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "f": 40,
+              "v": "neutralTalk"
+            }
+          ],
+          "yaw": -10,
+          "talk": [
+            54,
+            65
+          ],
+          "look": [
+            0,
+            -0.02
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -2.85,
+              4.6,
+              11.45
+            ],
+            "target": [
+              0,
+              3.8,
+              0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -2.46,
+              4.6,
+              9.85
+            ],
+            "target": [
+              0,
+              3.8,
+              0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 54,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        },
+        {
+          "type": "embers",
+          "count": 60,
+          "box": [
+            16,
+            8,
+            10
+          ],
+          "centre": [
+            0,
+            4.5,
+            -1
+          ],
+          "size": 0.12,
+          "gain": 1.4
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#2b3966",
+          "horizon": "#f0a986",
+          "gradientHeight": 0.42,
+          "haze": "#e8b395",
+          "hazeHeight": 0.05,
+          "cloudLight": "#ffe1c4",
+          "cloudDark": "#947899",
+          "cloudCover": 0.34,
+          "cloudScale": 1.1,
+          "cloudSeed": 7
+        },
+        "fog": {
+          "color": "#c9a49c",
+          "density": 0.0042
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#f5cbb0",
+            "ground": "#3f4659",
+            "intensity": 1.15
+          },
+          "key": {
+            "color": "#ffd29e",
+            "intensity": 2.05,
+            "from": [
+              -0.6,
+              0.58,
+              0.72
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.04,
+          "bloom": {
+            "strength": 0.2,
+            "radius": 0.55,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.12,
+            "contrast": 1.05,
+            "lift": [
+              0.01,
+              0.01,
+              0.02
+            ],
+            "gain": [
+              1.04,
+              1.0,
+              0.95
+            ],
+            "gamma": 1.0,
+            "vignette": 0.12
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "pop_soft",
+          "word": 57
+        }
+      ]
+    },
+    {
+      "id": "s08_nobody_bluer",
+      "frames": 92,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0,
+            0
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "deadpan"
+            }
+          ],
+          "yaw": 6,
+          "talk": [
+            66,
+            70
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.84,
+              4.75,
+              7.96
+            ],
+            "target": [
+              0,
+              4.65,
+              0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.79,
+              4.75,
+              7.48
+            ],
+            "target": [
+              0,
+              4.65,
+              0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 66,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#2b3966",
+          "horizon": "#f0a986",
+          "gradientHeight": 0.42,
+          "haze": "#e8b395",
+          "hazeHeight": 0.05,
+          "cloudLight": "#ffe1c4",
+          "cloudDark": "#947899",
+          "cloudCover": 0.34,
+          "cloudScale": 1.1,
+          "cloudSeed": 7
+        },
+        "fog": {
+          "color": "#c9a49c",
+          "density": 0.0042
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#f5cbb0",
+            "ground": "#3f4659",
+            "intensity": 1.15
+          },
+          "key": {
+            "color": "#ffd29e",
+            "intensity": 2.05,
+            "from": [
+              -0.6,
+              0.58,
+              0.72
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.04,
+          "bloom": {
+            "strength": 0.2,
+            "radius": 0.55,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.12,
+            "contrast": 1.05,
+            "lift": [
+              0.01,
+              0.01,
+              0.02
+            ],
+            "gain": [
+              1.04,
+              1.0,
+              0.95
+            ],
+            "gamma": 1.0,
+            "vignette": 0.12
+          }
+        }
+      },
+      "sound": "hit"
+    },
+    {
+      "id": "s09_school_stared",
+      "frames": 160,
+      "set": "winterBridge",
+      "look": "DAY_SUN",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -2.5,
+            0.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "yaw": 20,
+          "look": [
+            0.04,
+            0
+          ]
+        },
+        {
+          "character": "derek",
+          "pos": [
+            2.8,
+            -0.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "laugh"
+            }
+          ],
+          "yaw": -45,
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 76
+            }
+          ]
+        },
+        {
+          "character": "crowd_a",
+          "pos": [
+            0.5,
+            -3.0
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            }
+          ],
+          "yaw": 15
+        },
+        {
+          "character": "crowd_b",
+          "pos": [
+            5.8,
+            -2.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "laugh"
+            }
+          ],
+          "yaw": -35
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              4.85,
+              5.5,
+              16.47
+            ],
+            "target": [
+              0.5,
+              3.6,
+              -1.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              4.29,
+              5.22,
+              14.19
+            ],
+            "target": [
+              0.5,
+              3.6,
+              -1.0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 71,
+      "setParams": {
+        "snowy": true,
+        "lanterns": false,
+        "showLockers": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d84b8",
+          "horizon": "#d6e4f2",
+          "gradientHeight": 0.42,
+          "haze": "#dce7f4",
+          "hazeHeight": 0.04,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#b6c5d9",
+          "cloudCover": 0.35,
+          "cloudScale": 1.1,
+          "cloudSeed": 4
+        },
+        "fog": {
+          "color": "#cfddeb",
+          "density": 0.0038
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#eef4fc",
+            "ground": "#7c8899",
+            "intensity": 1.35
+          },
+          "key": {
+            "color": "#fff4e6",
+            "intensity": 2.15,
+            "from": [
+              -0.6,
+              0.72,
+              0.65
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.02,
+          "bloom": {
+            "strength": 0.16,
+            "radius": 0.5,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.9
+          },
+          "grade": {
+            "saturation": 1.08,
+            "contrast": 1.04,
+            "lift": [
+              0.0,
+              0.0,
+              0.01
+            ],
+            "gain": [
+              1.0,
+              1.0,
+              1.02
+            ],
+            "gamma": 1.0,
+            "vignette": 0.08
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -4
+        }
+      ]
+    },
+    {
+      "id": "s10_derek_locker",
+      "frames": 77,
+      "set": "winterBridge",
+      "look": "DAY_SUN",
+      "actors": [
+        {
+          "character": "derek",
+          "pos": [
+            2.2,
+            -0.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryTalk"
+            },
+            {
+              "f": 28,
+              "v": "smug"
+            }
+          ],
+          "yaw": -55,
+          "clips": [
+            {
+              "clip": "castForward",
+              "word": 85
+            }
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.0,
+            0.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            }
+          ],
+          "yaw": 50
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              4.86,
+              4.6,
+              11.23
+            ],
+            "target": [
+              1.5,
+              3.8,
+              -0.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              4.39,
+              4.6,
+              9.59
+            ],
+            "target": [
+              1.5,
+              3.8,
+              -0.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 83,
+      "setParams": {
+        "snowy": true,
+        "lanterns": false,
+        "showLockers": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d84b8",
+          "horizon": "#d6e4f2",
+          "gradientHeight": 0.42,
+          "haze": "#dce7f4",
+          "hazeHeight": 0.04,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#b6c5d9",
+          "cloudCover": 0.35,
+          "cloudScale": 1.1,
+          "cloudSeed": 4
+        },
+        "fog": {
+          "color": "#cfddeb",
+          "density": 0.0038
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#eef4fc",
+            "ground": "#7c8899",
+            "intensity": 1.35
+          },
+          "key": {
+            "color": "#fff4e6",
+            "intensity": 2.15,
+            "from": [
+              -0.6,
+              0.72,
+              0.65
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.02,
+          "bloom": {
+            "strength": 0.16,
+            "radius": 0.5,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.9
+          },
+          "grade": {
+            "saturation": 1.08,
+            "contrast": 1.04,
+            "lift": [
+              0.0,
+              0.0,
+              0.01
+            ],
+            "gain": [
+              1.0,
+              1.0,
+              1.02
+            ],
+            "gamma": 1.0,
+            "vignette": 0.08
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "click",
+          "word": 86
+        }
+      ],
+      "sound": "hit"
+    },
+    {
+      "id": "s11_watch_out_indigo",
+      "frames": 132,
+      "set": "winterBridge",
+      "look": "DAY_SUN",
+      "actors": [
+        {
+          "character": "derek",
+          "pos": [
+            2.2,
+            -0.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "laugh"
+            },
+            {
+              "f": 28,
+              "v": "angryTalk"
+            }
+          ],
+          "yaw": -10,
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 92
+            }
+          ],
+          "talk": [
+            92,
+            101
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.78,
+              4.75,
+              7.58
+            ],
+            "target": [
+              2.2,
+              4.65,
+              -0.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.88,
+              4.75,
+              7.01
+            ],
+            "target": [
+              2.2,
+              4.65,
+              -0.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 92,
+      "setParams": {
+        "snowy": true,
+        "lanterns": false,
+        "showLockers": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d84b8",
+          "horizon": "#d6e4f2",
+          "gradientHeight": 0.42,
+          "haze": "#dce7f4",
+          "hazeHeight": 0.04,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#b6c5d9",
+          "cloudCover": 0.35,
+          "cloudScale": 1.1,
+          "cloudSeed": 4
+        },
+        "fog": {
+          "color": "#cfddeb",
+          "density": 0.0038
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#eef4fc",
+            "ground": "#7c8899",
+            "intensity": 1.35
+          },
+          "key": {
+            "color": "#fff4e6",
+            "intensity": 2.15,
+            "from": [
+              -0.6,
+              0.72,
+              0.65
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.02,
+          "bloom": {
+            "strength": 0.16,
+            "radius": 0.5,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.9
+          },
+          "grade": {
+            "saturation": 1.08,
+            "contrast": 1.04,
+            "lift": [
+              0.0,
+              0.0,
+              0.01
+            ],
+            "gain": [
+              1.0,
+              1.0,
+              1.02
+            ],
+            "gamma": 1.0,
+            "vignette": 0.08
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "pop_b",
+          "word": 95
+        }
+      ]
+    },
+    {
+      "id": "s12_sam_barber_open",
+      "frames": 143,
+      "set": "barberShop",
+      "look": "INTERIOR_NEUTRAL",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -2.6,
+            -3.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "f": 45,
+              "v": "neutralTalk"
+            }
+          ],
+          "yaw": 18
+        },
+        {
+          "character": "sam",
+          "pos": [
+            0.6,
+            -3.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "dotSmile"
+            },
+            {
+              "f": 48,
+              "v": "happyArcs"
+            }
+          ],
+          "yaw": -45,
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "word": 109
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              1.52,
+              4.7,
+              8.63
+            ],
+            "target": [
+              -1.5,
+              3.8,
+              -3.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              1.16,
+              4.7,
+              7.17
+            ],
+            "target": [
+              -1.5,
+              3.8,
+              -3.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 102,
+      "lookOverrides": {
+        "fog": {
+          "color": "#d8c9b8",
+          "density": 0.0022
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#f5e3cc",
+            "ground": "#755a44",
+            "intensity": 1.55
+          },
+          "key": {
+            "color": "#ffe2b8",
+            "intensity": 2.0,
+            "from": [
+              0.45,
+              0.78,
+              0.75
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.04,
+          "bloom": {
+            "strength": 0.18,
+            "radius": 0.55,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.3,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.04,
+            "lift": [
+              0.01,
+              0.005,
+              0.0
+            ],
+            "gain": [
+              1.03,
+              1.0,
+              0.95
+            ],
+            "gamma": 1.0,
+            "vignette": 0.1
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "bell_pop",
+          "word": 103
+        }
+      ]
+    },
+    {
+      "id": "s13_sam_quote",
+      "frames": 130,
+      "set": "barberShop",
+      "look": "INTERIOR_NEUTRAL",
+      "actors": [
+        {
+          "character": "sam",
+          "pos": [
+            0.6,
+            -3.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "dotSmile"
+            },
+            {
+              "f": 28,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": -15,
+          "talk": [
+            119,
+            125
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -1.06,
+              4.75,
+              4.03
+            ],
+            "target": [
+              0.6,
+              4.65,
+              -3.8
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -0.95,
+              4.75,
+              3.48
+            ],
+            "target": [
+              0.6,
+              4.65,
+              -3.8
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 116,
+      "lookOverrides": {
+        "fog": {
+          "color": "#d8c9b8",
+          "density": 0.0022
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#f5e3cc",
+            "ground": "#755a44",
+            "intensity": 1.55
+          },
+          "key": {
+            "color": "#ffe2b8",
+            "intensity": 2.0,
+            "from": [
+              0.45,
+              0.78,
+              0.75
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.04,
+          "bloom": {
+            "strength": 0.18,
+            "radius": 0.55,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.3,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.04,
+            "lift": [
+              0.01,
+              0.005,
+              0.0
+            ],
+            "gain": [
+              1.03,
+              1.0,
+              0.95
+            ],
+            "gamma": 1.0,
+            "vignette": 0.1
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "pop_c",
+          "word": 119
+        }
+      ]
+    },
+    {
+      "id": "s14_snowy_bridge_fair",
+      "frames": 149,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happyArcs"
+            }
+          ],
+          "yaw": 15
+        },
+        {
+          "character": "owen",
+          "pos": [
+            0.2,
+            0.6
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": 10,
+          "clips": [
+            {
+              "clip": "wave",
+              "word": 136
+            }
+          ]
+        },
+        {
+          "character": "crowd_a",
+          "pos": [
+            -5.2,
+            -1.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happyArcs"
+            }
+          ],
+          "yaw": 25,
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "to": [
+            -3.5,
+            0.5
+          ]
+        },
+        {
+          "character": "crowd_b",
+          "pos": [
+            4.0,
+            -1.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": -25
+        },
+        {
+          "character": "derek",
+          "pos": [
+            6.2,
+            -0.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            }
+          ],
+          "yaw": -35
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -3.3,
+              6.0,
+              17.51
+            ],
+            "target": [
+              0,
+              3.6,
+              -1.2
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -2.84,
+              5.7,
+              14.89
+            ],
+            "target": [
+              0,
+              3.6,
+              -1.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 126,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        },
+        {
+          "type": "embers",
+          "count": 80,
+          "box": [
+            18,
+            9,
+            10
+          ],
+          "centre": [
+            0,
+            4.5,
+            -2
+          ],
+          "size": 0.13,
+          "gain": 1.4
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true,
+        "showCocoa": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#2b3966",
+          "horizon": "#f0a986",
+          "gradientHeight": 0.42,
+          "haze": "#e8b395",
+          "hazeHeight": 0.05,
+          "cloudLight": "#ffe1c4",
+          "cloudDark": "#947899",
+          "cloudCover": 0.34,
+          "cloudScale": 1.1,
+          "cloudSeed": 7
+        },
+        "fog": {
+          "color": "#c9a49c",
+          "density": 0.0042
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#f5cbb0",
+            "ground": "#3f4659",
+            "intensity": 1.15
+          },
+          "key": {
+            "color": "#ffd29e",
+            "intensity": 2.05,
+            "from": [
+              -0.6,
+              0.58,
+              0.72
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.04,
+          "bloom": {
+            "strength": 0.2,
+            "radius": 0.55,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.12,
+            "contrast": 1.05,
+            "lift": [
+              0.01,
+              0.01,
+              0.02
+            ],
+            "gain": [
+              1.04,
+              1.0,
+              0.95
+            ],
+            "gamma": 1.0,
+            "vignette": 0.12
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -4
+        },
+        {
+          "type": "crowd_cheer",
+          "dur": "shot",
+          "gain": -14
+        }
+      ]
+    },
+    {
+      "id": "s15_warm_lamps_scarves",
+      "frames": 145,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.8,
+            0.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": 20
+        },
+        {
+          "character": "owen",
+          "pos": [
+            1.2,
+            0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "laugh"
+            }
+          ],
+          "yaw": -20,
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "word": 145
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              2.6,
+              4.6,
+              12.22
+            ],
+            "target": [
+              -0.5,
+              3.8,
+              -0.2
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              2.23,
+              4.6,
+              10.73
+            ],
+            "target": [
+              -0.5,
+              3.8,
+              -0.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 141,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true,
+        "showCocoa": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#2b3966",
+          "horizon": "#f0a986",
+          "gradientHeight": 0.42,
+          "haze": "#e8b395",
+          "hazeHeight": 0.05,
+          "cloudLight": "#ffe1c4",
+          "cloudDark": "#947899",
+          "cloudCover": 0.34,
+          "cloudScale": 1.1,
+          "cloudSeed": 7
+        },
+        "fog": {
+          "color": "#c9a49c",
+          "density": 0.0042
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#f5cbb0",
+            "ground": "#3f4659",
+            "intensity": 1.15
+          },
+          "key": {
+            "color": "#ffd29e",
+            "intensity": 2.05,
+            "from": [
+              -0.6,
+              0.58,
+              0.72
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.04,
+          "bloom": {
+            "strength": 0.2,
+            "radius": 0.55,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.12,
+            "contrast": 1.05,
+            "lift": [
+              0.01,
+              0.01,
+              0.02
+            ],
+            "gain": [
+              1.04,
+              1.0,
+              0.95
+            ],
+            "gamma": 1.0,
+            "vignette": 0.12
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "pop_soft_in",
+          "word": 143
+        }
+      ]
+    },
+    {
+      "id": "s16_owen_slips_past",
+      "frames": 122,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "owen",
+          "pos": [
+            0.5,
+            0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "yaw": 80,
+          "clips": [
+            {
+              "clip": "runLeaning",
+              "at": 0
+            }
+          ],
+          "to": [
+            4.8,
+            -1.2
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            0.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "hollowShock"
+            }
+          ],
+          "yaw": 70,
+          "clips": [
+            {
+              "clip": "handUpQuick",
+              "word": 161
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              3.95,
+              4.6,
+              12.42
+            ],
+            "target": [
+              0.5,
+              3.6,
+              0.4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              7.9,
+              4.6,
+              9.61
+            ],
+            "target": [
+              4.8,
+              3.6,
+              -1.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 152,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#121b38",
+          "horizon": "#344978",
+          "gradientHeight": 0.45,
+          "haze": "#2a3e6b",
+          "hazeHeight": 0.04,
+          "cloudLight": "#586e9c",
+          "cloudDark": "#141f3b",
+          "cloudCover": 0.28,
+          "cloudScale": 1.2,
+          "cloudSeed": 9
+        },
+        "fog": {
+          "color": "#1d2947",
+          "density": 0.0048
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#6d88bd",
+            "ground": "#1c2233",
+            "intensity": 1.1
+          },
+          "key": {
+            "color": "#d8e4ff",
+            "intensity": 1.8,
+            "from": [
+              -0.4,
+              0.72,
+              0.8
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.22,
+            "radius": 0.58,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.05,
+            "lift": [
+              0.0,
+              0.0,
+              0.02
+            ],
+            "gain": [
+              0.98,
+              1.0,
+              1.06
+            ],
+            "gamma": 1.0,
+            "vignette": 0.14
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "riser",
+          "at": 0,
+          "lead": 1.84,
+          "gain": -4
+        },
+        {
+          "type": "pop",
+          "word": 161
+        }
+      ]
+    },
+    {
+      "id": "s17_bolted_icy_steps",
+      "frames": 87,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "owen",
+          "pos": [
+            1.8,
+            -0.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            }
+          ],
+          "yaw": 85,
+          "clips": [
+            {
+              "clip": "runLeaning",
+              "at": 0
+            }
+          ],
+          "to": [
+            6.0,
+            -2.2
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.3,
+              4.6,
+              10.44
+            ],
+            "target": [
+              3.2,
+              3.6,
+              -1.2
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.7,
+              4.6,
+              8.81
+            ],
+            "target": [
+              3.2,
+              3.6,
+              -1.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 164,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#121b38",
+          "horizon": "#344978",
+          "gradientHeight": 0.45,
+          "haze": "#2a3e6b",
+          "hazeHeight": 0.04,
+          "cloudLight": "#586e9c",
+          "cloudDark": "#141f3b",
+          "cloudCover": 0.28,
+          "cloudScale": 1.2,
+          "cloudSeed": 9
+        },
+        "fog": {
+          "color": "#1d2947",
+          "density": 0.0048
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#6d88bd",
+            "ground": "#1c2233",
+            "intensity": 1.1
+          },
+          "key": {
+            "color": "#d8e4ff",
+            "intensity": 1.8,
+            "from": [
+              -0.4,
+              0.72,
+              0.8
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.22,
+            "radius": 0.58,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.05,
+            "lift": [
+              0.0,
+              0.0,
+              0.02
+            ],
+            "gain": [
+              0.98,
+              1.0,
+              1.06
+            ],
+            "gamma": 1.0,
+            "vignette": 0.14
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "whoosh_quick",
+          "word": 165
+        }
+      ]
+    },
+    {
+      "id": "s18_tess_derek_chase",
+      "frames": 200,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            0.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryTalk"
+            }
+          ],
+          "yaw": 85,
+          "clips": [
+            {
+              "clip": "runLeaning",
+              "at": 0
+            }
+          ],
+          "to": [
+            2.8,
+            -0.4
+          ]
+        },
+        {
+          "character": "derek",
+          "pos": [
+            -5.2,
+            -0.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryFrown"
+            }
+          ],
+          "yaw": 85,
+          "clips": [
+            {
+              "clip": "runLeaning",
+              "at": 0
+            }
+          ],
+          "to": [
+            -0.5,
+            -1.2
+          ]
+        },
+        {
+          "character": "crowd_a",
+          "pos": [
+            -7.2,
+            1.0
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "yaw": 85,
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "to": [
+            -2.5,
+            0.6
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -0.69,
+              4.6,
+              13.2
+            ],
+            "target": [
+              -3.5,
+              3.7,
+              0.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              4.73,
+              4.6,
+              11.38
+            ],
+            "target": [
+              2.2,
+              3.7,
+              -0.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 174,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#121b38",
+          "horizon": "#344978",
+          "gradientHeight": 0.45,
+          "haze": "#2a3e6b",
+          "hazeHeight": 0.04,
+          "cloudLight": "#586e9c",
+          "cloudDark": "#141f3b",
+          "cloudCover": 0.28,
+          "cloudScale": 1.2,
+          "cloudSeed": 9
+        },
+        "fog": {
+          "color": "#1d2947",
+          "density": 0.0048
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#6d88bd",
+            "ground": "#1c2233",
+            "intensity": 1.1
+          },
+          "key": {
+            "color": "#d8e4ff",
+            "intensity": 1.8,
+            "from": [
+              -0.4,
+              0.72,
+              0.8
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.22,
+            "radius": 0.58,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.05,
+            "lift": [
+              0.0,
+              0.0,
+              0.02
+            ],
+            "gain": [
+              0.98,
+              1.0,
+              1.06
+            ],
+            "gamma": 1.0,
+            "vignette": 0.14
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "crowd_panic",
+          "dur": "shot",
+          "gain": -13
+        }
+      ]
+    },
+    {
+      "id": "s19_owen_torn_collar",
+      "frames": 193,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "owen",
+          "pos": [
+            0.0,
+            -0.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "f": 45,
+              "v": "nervous"
+            }
+          ],
+          "yaw": 12,
+          "clips": [
+            {
+              "clip": "reachForward",
+              "word": 207
+            }
+          ],
+          "look": [
+            0,
+            0.05
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              3.11,
+              4.2,
+              9.98
+            ],
+            "target": [
+              0.5,
+              2.6,
+              -0.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              2.75,
+              4.2,
+              8.51
+            ],
+            "target": [
+              0.5,
+              2.6,
+              -0.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 196,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true,
+        "showCollar": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#121b38",
+          "horizon": "#344978",
+          "gradientHeight": 0.45,
+          "haze": "#2a3e6b",
+          "hazeHeight": 0.04,
+          "cloudLight": "#586e9c",
+          "cloudDark": "#141f3b",
+          "cloudCover": 0.28,
+          "cloudScale": 1.2,
+          "cloudSeed": 9
+        },
+        "fog": {
+          "color": "#1d2947",
+          "density": 0.0048
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#6d88bd",
+            "ground": "#1c2233",
+            "intensity": 1.1
+          },
+          "key": {
+            "color": "#d8e4ff",
+            "intensity": 1.8,
+            "from": [
+              -0.4,
+              0.72,
+              0.8
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.22,
+            "radius": 0.58,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.05,
+            "lift": [
+              0.0,
+              0.0,
+              0.02
+            ],
+            "gain": [
+              0.98,
+              1.0,
+              1.06
+            ],
+            "gamma": 1.0,
+            "vignette": 0.14
+          }
+        }
+      },
+      "sound": "hit"
+    },
+    {
+      "id": "s20_owen_asks_biscuit",
+      "frames": 142,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "owen",
+          "pos": [
+            0.0,
+            -0.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "f": 24,
+              "v": "hollowShock"
+            }
+          ],
+          "yaw": -8,
+          "talk": [
+            221,
+            226
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -1.14,
+              4.75,
+              7.32
+            ],
+            "target": [
+              0.0,
+              4.65,
+              -0.8
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -1.06,
+              4.75,
+              6.75
+            ],
+            "target": [
+              0.0,
+              4.65,
+              -0.8
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 215,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true,
+        "showCollar": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#121b38",
+          "horizon": "#344978",
+          "gradientHeight": 0.45,
+          "haze": "#2a3e6b",
+          "hazeHeight": 0.04,
+          "cloudLight": "#586e9c",
+          "cloudDark": "#141f3b",
+          "cloudCover": 0.28,
+          "cloudScale": 1.2,
+          "cloudSeed": 9
+        },
+        "fog": {
+          "color": "#1d2947",
+          "density": 0.0048
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#6d88bd",
+            "ground": "#1c2233",
+            "intensity": 1.1
+          },
+          "key": {
+            "color": "#d8e4ff",
+            "intensity": 1.8,
+            "from": [
+              -0.4,
+              0.72,
+              0.8
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.22,
+            "radius": 0.58,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.05,
+            "lift": [
+              0.0,
+              0.0,
+              0.02
+            ],
+            "gain": [
+              0.98,
+              1.0,
+              1.06
+            ],
+            "gamma": 1.0,
+            "vignette": 0.14
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "bell_pop",
+          "word": 221
+        }
+      ]
+    },
+    {
+      "id": "s21_crowd_silent",
+      "frames": 94,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.5,
+            0.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "hollowShock"
+            }
+          ],
+          "yaw": 20
+        },
+        {
+          "character": "derek",
+          "pos": [
+            3.5,
+            -0.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            }
+          ],
+          "yaw": -35
+        },
+        {
+          "character": "crowd_a",
+          "pos": [
+            -5.2,
+            -2.0
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "yaw": 25
+        },
+        {
+          "character": "crowd_b",
+          "pos": [
+            5.8,
+            -2.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "yaw": -30
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              3.04,
+              5.5,
+              16.23
+            ],
+            "target": [
+              0,
+              3.6,
+              -1.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              2.73,
+              5.22,
+              14.51
+            ],
+            "target": [
+              0,
+              3.6,
+              -1.0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 227,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#121b38",
+          "horizon": "#344978",
+          "gradientHeight": 0.45,
+          "haze": "#2a3e6b",
+          "hazeHeight": 0.04,
+          "cloudLight": "#586e9c",
+          "cloudDark": "#141f3b",
+          "cloudCover": 0.28,
+          "cloudScale": 1.2,
+          "cloudSeed": 9
+        },
+        "fog": {
+          "color": "#1d2947",
+          "density": 0.0048
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#6d88bd",
+            "ground": "#1c2233",
+            "intensity": 1.1
+          },
+          "key": {
+            "color": "#d8e4ff",
+            "intensity": 1.8,
+            "from": [
+              -0.4,
+              0.72,
+              0.8
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.22,
+            "radius": 0.58,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.05,
+            "lift": [
+              0.0,
+              0.0,
+              0.02
+            ],
+            "gain": [
+              0.98,
+              1.0,
+              1.06
+            ],
+            "gamma": 1.0,
+            "vignette": 0.14
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "loading_soft",
+          "word": 231
+        }
+      ]
+    },
+    {
+      "id": "s22_summer_memory_biscuit",
+      "frames": 175,
+      "set": "winterBridge",
+      "look": "PEACH_HIGHKEY",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.8,
+            0.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": 20
+        },
+        {
+          "character": "owen",
+          "pos": [
+            -0.2,
+            0.5
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "laugh"
+            }
+          ],
+          "yaw": 28,
+          "clips": [
+            {
+              "clip": "wave",
+              "word": 244
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              3.79,
+              4.5,
+              12.81
+            ],
+            "target": [
+              0.6,
+              3.4,
+              0.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              3.41,
+              4.5,
+              11.27
+            ],
+            "target": [
+              0.6,
+              3.4,
+              0.0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 235,
+      "setParams": {
+        "snowy": false,
+        "lanterns": false,
+        "showDog": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d9be0",
+          "horizon": "#fdecd2",
+          "gradientHeight": 0.45,
+          "haze": "#ffe9c7",
+          "hazeHeight": 0.05,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#d9e2ed",
+          "cloudCover": 0.25,
+          "cloudScale": 1.0,
+          "cloudSeed": 2
+        },
+        "fog": {
+          "color": "#f5e3c8",
+          "density": 0.003
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#fff0d6",
+            "ground": "#8f7a62",
+            "intensity": 1.55
+          },
+          "key": {
+            "color": "#ffdfa6",
+            "intensity": 2.35,
+            "from": [
+              -0.5,
+              0.68,
+              0.68
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.2,
+            "radius": 0.6,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.3,
+            "intensity": 0.85
+          },
+          "grade": {
+            "saturation": 1.15,
+            "contrast": 1.04,
+            "lift": [
+              0.01,
+              0.005,
+              0.0
+            ],
+            "gain": [
+              1.06,
+              1.02,
+              0.94
+            ],
+            "gamma": 1.0,
+            "vignette": 0.06
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -4
+        }
+      ]
+    },
+    {
+      "id": "s23_morning_lies_darker",
+      "frames": 290,
+      "set": "winterBridge",
+      "look": "PEACH_HIGHKEY",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.5,
+            0.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "dotSmile"
+            },
+            {
+              "f": 55,
+              "v": "worried"
+            }
+          ],
+          "yaw": 25,
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "word": 258
+            }
+          ],
+          "talk": [
+            251,
+            281
+          ]
+        },
+        {
+          "character": "owen",
+          "pos": [
+            1.2,
+            0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": -25
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -3.52,
+              4.6,
+              12.33
+            ],
+            "target": [
+              -0.5,
+              3.6,
+              0.2
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -3.1,
+              4.6,
+              10.63
+            ],
+            "target": [
+              -0.5,
+              3.6,
+              0.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 251,
+      "setParams": {
+        "snowy": false,
+        "lanterns": false,
+        "showDog": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#5d9be0",
+          "horizon": "#fdecd2",
+          "gradientHeight": 0.45,
+          "haze": "#ffe9c7",
+          "hazeHeight": 0.05,
+          "cloudLight": "#ffffff",
+          "cloudDark": "#d9e2ed",
+          "cloudCover": 0.25,
+          "cloudScale": 1.0,
+          "cloudSeed": 2
+        },
+        "fog": {
+          "color": "#f5e3c8",
+          "density": 0.003
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#fff0d6",
+            "ground": "#8f7a62",
+            "intensity": 1.55
+          },
+          "key": {
+            "color": "#ffdfa6",
+            "intensity": 2.35,
+            "from": [
+              -0.5,
+              0.68,
+              0.68
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.2,
+            "radius": 0.6,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.3,
+            "intensity": 0.85
+          },
+          "grade": {
+            "saturation": 1.15,
+            "contrast": 1.04,
+            "lift": [
+              0.01,
+              0.005,
+              0.0
+            ],
+            "gain": [
+              1.06,
+              1.02,
+              0.94
+            ],
+            "gamma": 1.0,
+            "vignette": 0.06
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "clock_tick",
+          "dur": "shot",
+          "gain": -12
+        }
+      ]
+    },
+    {
+      "id": "s24_callback_hug_owen",
+      "frames": 171,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.1,
+            -0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "f": 40,
+              "v": "dotSmile"
+            }
+          ],
+          "yaw": 50,
+          "clips": [
+            {
+              "clip": "reachForward",
+              "word": 294
+            }
+          ]
+        },
+        {
+          "character": "owen",
+          "pos": [
+            0.9,
+            -0.6
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "yaw": -50
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              1.89,
+              4.4,
+              10.36
+            ],
+            "target": [
+              -0.4,
+              3.6,
+              -0.4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              1.57,
+              4.4,
+              8.85
+            ],
+            "target": [
+              -0.4,
+              3.6,
+              -0.4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 282,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true,
+        "showCollar": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#121b38",
+          "horizon": "#344978",
+          "gradientHeight": 0.45,
+          "haze": "#2a3e6b",
+          "hazeHeight": 0.04,
+          "cloudLight": "#586e9c",
+          "cloudDark": "#141f3b",
+          "cloudCover": 0.28,
+          "cloudScale": 1.2,
+          "cloudSeed": 9
+        },
+        "fog": {
+          "color": "#1d2947",
+          "density": 0.0048
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#6d88bd",
+            "ground": "#1c2233",
+            "intensity": 1.1
+          },
+          "key": {
+            "color": "#d8e4ff",
+            "intensity": 1.8,
+            "from": [
+              -0.4,
+              0.72,
+              0.8
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.22,
+            "radius": 0.58,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.05,
+            "lift": [
+              0.0,
+              0.0,
+              0.02
+            ],
+            "gain": [
+              0.98,
+              1.0,
+              1.06
+            ],
+            "gamma": 1.0,
+            "vignette": 0.14
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "bell_pop",
+          "word": 282
+        }
+      ]
+    },
+    {
+      "id": "s25_tess_truth",
+      "frames": 201,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.1,
+            -0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "f": 42,
+              "v": "dotSmile"
+            }
+          ],
+          "yaw": 15,
+          "talk": [
+            298,
+            314
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.32,
+              4.75,
+              7.68
+            ],
+            "target": [
+              -1.1,
+              4.65,
+              -0.4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.22,
+              4.75,
+              7.11
+            ],
+            "target": [
+              -1.1,
+              4.65,
+              -0.4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 298,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#121b38",
+          "horizon": "#344978",
+          "gradientHeight": 0.45,
+          "haze": "#2a3e6b",
+          "hazeHeight": 0.04,
+          "cloudLight": "#586e9c",
+          "cloudDark": "#141f3b",
+          "cloudCover": 0.28,
+          "cloudScale": 1.2,
+          "cloudSeed": 9
+        },
+        "fog": {
+          "color": "#1d2947",
+          "density": 0.0048
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#6d88bd",
+            "ground": "#1c2233",
+            "intensity": 1.1
+          },
+          "key": {
+            "color": "#d8e4ff",
+            "intensity": 1.8,
+            "from": [
+              -0.4,
+              0.72,
+              0.8
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.22,
+            "radius": 0.58,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.05,
+            "lift": [
+              0.0,
+              0.0,
+              0.02
+            ],
+            "gain": [
+              0.98,
+              1.0,
+              1.06
+            ],
+            "gamma": 1.0,
+            "vignette": 0.14
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "pop_soft",
+          "word": 303
+        }
+      ]
+    },
+    {
+      "id": "s26_hair_stays_cobalt",
+      "frames": 211,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.1,
+            -0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "neutralTalk"
+            },
+            {
+              "f": 40,
+              "v": "deadpan"
+            }
+          ],
+          "yaw": 12
+        },
+        {
+          "character": "owen",
+          "pos": [
+            1.1,
+            -0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            }
+          ],
+          "yaw": -12
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -2.45,
+              4.6,
+              11.34
+            ],
+            "target": [
+              0.0,
+              3.8,
+              -0.2
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -2.16,
+              4.6,
+              9.96
+            ],
+            "target": [
+              0.0,
+              3.8,
+              -0.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 315,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#121b38",
+          "horizon": "#344978",
+          "gradientHeight": 0.45,
+          "haze": "#2a3e6b",
+          "hazeHeight": 0.04,
+          "cloudLight": "#586e9c",
+          "cloudDark": "#141f3b",
+          "cloudCover": 0.28,
+          "cloudScale": 1.2,
+          "cloudSeed": 9
+        },
+        "fog": {
+          "color": "#1d2947",
+          "density": 0.0048
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#6d88bd",
+            "ground": "#1c2233",
+            "intensity": 1.1
+          },
+          "key": {
+            "color": "#d8e4ff",
+            "intensity": 1.8,
+            "from": [
+              -0.4,
+              0.72,
+              0.8
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.05,
+          "bloom": {
+            "strength": 0.22,
+            "radius": 0.58,
+            "threshold": 0.95
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.1,
+            "contrast": 1.05,
+            "lift": [
+              0.0,
+              0.0,
+              0.02
+            ],
+            "gain": [
+              0.98,
+              1.0,
+              1.06
+            ],
+            "gamma": 1.0,
+            "vignette": 0.14
+          }
+        }
+      },
+      "sound": "hit"
+    },
+    {
+      "id": "s27_owen_smiles_back",
+      "frames": 232,
+      "set": "winterBridge",
+      "look": "DUSK_MAGENTA",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.1,
+            -0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "dotSmile"
+            },
+            {
+              "f": 45,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": 30
+        },
+        {
+          "character": "owen",
+          "pos": [
+            1.1,
+            -0.4
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happyArcs"
+            },
+            {
+              "f": 35,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": -30,
+          "clips": [
+            {
+              "clip": "wave",
+              "word": 347
+            }
+          ],
+          "talk": [
+            347,
+            352
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              1.88,
+              4.5,
+              10.44
+            ],
+            "target": [
+              0.0,
+              3.7,
+              -0.2
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              1.65,
+              4.5,
+              9.16
+            ],
+            "target": [
+              0.0,
+              3.7,
+              -0.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 330,
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 900,
+          "box": [
+            28,
+            16,
+            18
+          ],
+          "centre": [
+            0,
+            7,
+            1
+          ],
+          "length": 0.22,
+          "opacity": 0.55
+        },
+        {
+          "type": "embers",
+          "count": 90,
+          "box": [
+            18,
+            9,
+            10
+          ],
+          "centre": [
+            0,
+            4.5,
+            -2
+          ],
+          "size": 0.14,
+          "gain": 1.5
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#2b3966",
+          "horizon": "#f0a986",
+          "gradientHeight": 0.42,
+          "haze": "#e8b395",
+          "hazeHeight": 0.05,
+          "cloudLight": "#ffe1c4",
+          "cloudDark": "#947899",
+          "cloudCover": 0.34,
+          "cloudScale": 1.1,
+          "cloudSeed": 7
+        },
+        "fog": {
+          "color": "#c9a49c",
+          "density": 0.0042
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#f5cbb0",
+            "ground": "#3f4659",
+            "intensity": 1.15
+          },
+          "key": {
+            "color": "#ffd29e",
+            "intensity": 2.05,
+            "from": [
+              -0.6,
+              0.58,
+              0.72
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.04,
+          "bloom": {
+            "strength": 0.2,
+            "radius": 0.55,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.12,
+            "contrast": 1.05,
+            "lift": [
+              0.01,
+              0.01,
+              0.02
+            ],
+            "gain": [
+              1.04,
+              1.0,
+              0.95
+            ],
+            "gamma": 1.0,
+            "vignette": 0.12
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "money",
+          "word": 347,
+          "gain": -6
+        }
+      ]
+    },
+    {
+      "id": "s28_final_coda_square",
+      "frames": 175,
+      "set": "winterBridge",
+      "look": "PEACH_HIGHKEY",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.5,
+            0.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            },
+            {
+              "f": 42,
+              "v": "smug"
+            }
+          ],
+          "yaw": 82,
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "talk": [
+            358,
+            370
+          ],
+          "to": [
+            1.5,
+            0.0
+          ]
+        },
+        {
+          "character": "owen",
+          "pos": [
+            -2.8,
+            -1.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "laugh"
+            }
+          ],
+          "yaw": 82,
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "to": [
+            0.2,
+            -1.4
+          ]
+        },
+        {
+          "character": "crowd_a",
+          "pos": [
+            3.5,
+            -2.2
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happyArcs"
+            }
+          ],
+          "yaw": -30,
+          "clips": [
+            {
+              "clip": "wave",
+              "at": 0
+            }
+          ]
+        },
+        {
+          "character": "crowd_b",
+          "pos": [
+            5.2,
+            -1.8
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            }
+          ],
+          "yaw": -45
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              1.62,
+              4.8,
+              14.87
+            ],
+            "target": [
+              -1.5,
+              3.6,
+              0.2
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              4.31,
+              4.8,
+              13.2
+            ],
+            "target": [
+              1.5,
+              3.6,
+              0.0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "cue": 353,
+      "vfx": [
+        {
+          "type": "embers",
+          "count": 100,
+          "box": [
+            18,
+            9,
+            10
+          ],
+          "centre": [
+            0,
+            4.5,
+            -2
+          ],
+          "size": 0.14,
+          "gain": 1.5
+        }
+      ],
+      "setParams": {
+        "snowy": true,
+        "lanterns": true,
+        "showCocoa": true
+      },
+      "lookOverrides": {
+        "sky": {
+          "top": "#2b3966",
+          "horizon": "#f0a986",
+          "gradientHeight": 0.42,
+          "haze": "#e8b395",
+          "hazeHeight": 0.05,
+          "cloudLight": "#ffe1c4",
+          "cloudDark": "#947899",
+          "cloudCover": 0.34,
+          "cloudScale": 1.1,
+          "cloudSeed": 7
+        },
+        "fog": {
+          "color": "#c9a49c",
+          "density": 0.0042
+        },
+        "lights": {
+          "hemi": {
+            "sky": "#f5cbb0",
+            "ground": "#3f4659",
+            "intensity": 1.15
+          },
+          "key": {
+            "color": "#ffd29e",
+            "intensity": 2.05,
+            "from": [
+              -0.6,
+              0.58,
+              0.72
+            ],
+            "shadow": true
+          }
+        },
+        "post": {
+          "toneMapping": "aces",
+          "exposure": 1.04,
+          "bloom": {
+            "strength": 0.2,
+            "radius": 0.55,
+            "threshold": 0.96
+          },
+          "ao": {
+            "radius": 1.4,
+            "intensity": 0.95
+          },
+          "grade": {
+            "saturation": 1.12,
+            "contrast": 1.05,
+            "lift": [
+              0.01,
+              0.01,
+              0.02
+            ],
+            "gain": [
+              1.04,
+              1.0,
+              0.95
+            ],
+            "gamma": 1.0,
+            "vignette": 0.12
+          }
+        }
+      },
+      "sfx": [
+        {
+          "type": "bell_pop",
+          "word": 366
+        }
+      ]
+    }
+  ]
+}

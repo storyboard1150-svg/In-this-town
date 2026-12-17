@@ -11,6 +11,9 @@ import { buildCourtyard, FIRE_COURTYARD, WATER_COURTYARD, type CourtyardParams }
 import { buildVolcano, VOLCANO_DEFAULTS, type VolcanoParams } from "./volcano";
 import { buildKitchen, KITCHEN_DEFAULTS, type KitchenParams } from "./kitchen";
 import { buildNightField, NIGHT_FIELD_DEFAULTS, type NightFieldParams } from "./nightField";
+import { buildLanternBridge } from "./lanternBridge";
+import { buildBarberShop } from "./barberShop";
+import { buildWinterBridge, type WinterBridgeParams } from "./winterBridge";
 
 /** a set may return effects it placed itself (e.g. flames on its fire bowls); the shot updates them every frame */
 export type SetBuilder = (scene: THREE.Scene, params: Record<string, unknown>, seed: number) => void | Vfx[];
@@ -50,3 +53,8 @@ sets.add("volcano", (scene, p, seed) => {
   const q = p as Partial<VolcanoParams>;
   return buildVolcano(scene, { ...VOLCANO_DEFAULTS, ...q, houses: q.houses === null ? null : { ...VOLCANO_DEFAULTS.houses!, ...q.houses } }, seed);
 });
+
+sets.add("lanternBridge", (scene) => buildLanternBridge(scene));
+
+sets.add("barberShop", (scene) => buildBarberShop(scene));
+sets.add("winterBridge", (scene, p) => buildWinterBridge(scene, p as WinterBridgeParams));

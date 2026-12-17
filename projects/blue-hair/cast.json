@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "skin": "#e8bfa0",
+    "hair": { "style": "long", "color": "#163a8f" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#a84452", "trim": "#f0e6d8" },
+      "sleeves": { "color": "#a84452", "length": 1, "cuff": "#f0e6d8" },
+      "legs": { "color": "#232a3b", "length": 1, "shoes": "#161922" }
+    }
+  },
+  "owen": {
+    "skin": "#ebd0b8",
+    "hair": { "style": "curly", "color": "#6b4228" },
+    "outfit": {
+      "torso": { "kind": "stripes", "color": "#d9a536", "color2": "#f5efe6", "bands": 4 },
+      "sleeves": { "color": "#d9a536", "length": 1, "cuff": "#f5efe6" },
+      "legs": { "color": "#2f4e73", "length": 1, "shoes": "#1e2736" }
+    }
+  },
+  "derek": {
+    "skin": "#d69f78",
+    "hair": { "style": "curly", "color": "#593b26" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#2e6148", "strip": "#e8e4dc", "trim": "#1d3d2e" },
+      "sleeves": { "color": "#2e6148", "length": 1, "cuff": "#e8e4dc" },
+      "legs": { "color": "#252936", "length": 1, "shoes": "#151821" }
+    }
+  },
+  "sam": {
+    "skin": "#c9926e",
+    "hair": { "style": "sidePart", "color": "#a0a8b5" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#e6dfd3", "trim": "#8c6d53" },
+      "sleeves": { "color": "#e6dfd3", "length": 1, "cuff": "#8c6d53" },
+      "legs": { "color": "#3f4352", "length": 1, "shoes": "#1d1e26" }
+    }
+  },
+  "crowd_a": {
+    "skin": "#d9a882",
+    "hair": { "style": "sidePart", "color": "#2b221e" },
+    "outfit": {
+      "torso": { "kind": "plaid", "color": "#5a6e8c", "color2": "#788eae" },
+      "sleeves": { "color": "#5a6e8c", "length": 1 },
+      "legs": { "color": "#262c38", "length": 1, "shoes": "#181a22" }
+    }
+  },
+  "crowd_b": {
+    "skin": "#a66e4c",
+    "hair": { "style": "ponytail", "color": "#c99a4b" },
+    "outfit": {
+      "torso": { "kind": "stripes", "color": "#7b527a", "color2": "#ece5ed", "bands": 3 },
+      "sleeves": { "color": "#7b527a", "length": 1 },
+      "legs": { "color": "#242733", "length": 1, "shoes": "#15171f" }
+    }
+  },
+  "crowd_c": {
+    "skin": "#e3b898",
+    "hair": { "style": "bob", "color": "#6ba8d6" },
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#5a7353" },
+      "sleeves": { "color": "#5a7353", "length": 1 },
+      "legs": { "color": "#2a2e2b", "length": 1, "shoes": "#171a18" }
+    }
+  }
+}
