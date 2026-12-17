@@ -19,6 +19,7 @@ import { buildTacoPark, type TacoParkParams } from "./tacoPark";
 import { buildHussStreet, type HussStreetParams } from "./hussStreet";
 import { buildBakeryRoom } from "./bakeryRoom";
 import { buildBasementGym } from "./basementGym";
+import { buildSkySpire, type SkySpireParams } from "./skySpire";
 
 /** a set may return effects it placed itself (e.g. flames on its fire bowls); the shot updates them every frame */
 export type SetBuilder = (scene: THREE.Scene, params: Record<string, unknown>, seed: number) => void | Vfx[];
@@ -70,3 +71,5 @@ sets.add("tacoPark", (scene, p) => buildTacoPark(scene, p as TacoParkParams));
 sets.add("hussStreet", (scene, p) => buildHussStreet(scene, p as HussStreetParams));
 sets.add("bakeryRoom", (scene) => buildBakeryRoom(scene));
 sets.add("basementGym", (scene) => buildBasementGym(scene));
+
+sets.add("skySpire", (scene, p) => buildSkySpire(scene, p as SkySpireParams));

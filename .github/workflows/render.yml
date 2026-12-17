@@ -12,21 +12,21 @@ jobs:
       matrix:
         include:
           - idx: 0
-            range: "0-286"
+            range: "0-320"
           - idx: 1
-            range: "287-573"
+            range: "321-641"
           - idx: 2
-            range: "574-860"
+            range: "642-961"
           - idx: 3
-            range: "861-1147"
+            range: "962-1281"
           - idx: 4
-            range: "1148-1434"
+            range: "1282-1601"
           - idx: 5
-            range: "1435-1721"
+            range: "1602-1921"
           - idx: 6
-            range: "1722-2008"
+            range: "1922-2241"
           - idx: 7
-            range: "2009-2289"
+            range: "2242-2561"
 
     steps:
       - name: Checkout repository
@@ -55,13 +55,13 @@ jobs:
           sed -i 's/if (post.ao && post.ao.intensity > 0)/if (false \&\& post.ao \&\& post.ao.intensity > 0)/g' src/engine/post/pipeline.ts
 
       - name: Build final.json
-        run: npx tsx scripts/build-video.ts projects/huss-rent
+        run: npx tsx scripts/build-video.ts projects/fart-fly
 
       - name: Render chunk ${{ matrix.idx }} (${{ matrix.range }})
         run: |
           mkdir -p out
           npx remotion render src/index.ts Final out/part.mp4 \
-            --props=projects/huss-rent/final.json \
+            --props=projects/fart-fly/final.json \
             --frames=${{ matrix.range }} \
             --gl=swangle \
             --concurrency=1 \
@@ -92,10 +92,10 @@ jobs:
           pip install imageio-ffmpeg
           mkdir -p public/audio
           python3 scripts/mix_audio.py \
-            projects/huss-rent/audio/narration.wav \
-            projects/huss-rent/words.json \
-            public/audio/huss-rent.wav \
-            --sounds projects/huss-rent/sounds.json
+            projects/fart-fly/audio/narration.wav \
+            projects/fart-fly/words.json \
+            public/audio/fart-fly.wav \
+            --sounds projects/fart-fly/sounds.json
 
       - name: Download all chunks
         uses: actions/download-artifact@v4
@@ -109,11 +109,11 @@ jobs:
             echo "file '../chunks/chunk-$i/part.mp4'" >> chunks/list.txt
           done
           ffmpeg -y -f concat -safe 0 -i chunks/list.txt -c copy out/video_only.mp4
-          ffmpeg -y -i out/video_only.mp4 -i public/audio/huss-rent.wav \
-            -c:v copy -c:a aac -b:a 192k -shortest out/huss-rent.mp4
+          ffmpeg -y -i out/video_only.mp4 -i public/audio/fart-fly.wav \
+            -c:v copy -c:a aac -b:a 192k -shortest out/fart-fly.mp4
 
       - name: Upload final MP4 artifact
         uses: actions/upload-artifact@v4
         with:
-          name: huss-rent-mp4
-          path: out/huss-rent.mp4
+          name: fart-fly-mp4
+          path: out/fart-fly.mp4

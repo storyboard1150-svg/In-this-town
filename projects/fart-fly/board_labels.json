@@ -1,0 +1,242 @@
+[
+ {
+  "n": 1,
+  "id": "s01_sky_opener",
+  "t": 0,
+  "dur": 3.03,
+  "line": "In this town, every fart makes you fly.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "wide, push-in 17 %, pan/whip"
+ },
+ {
+  "n": 2,
+  "id": "s02_empty_street",
+  "t": 3.03,
+  "dur": 2.7,
+  "line": "You see, nobody uses cars or buses here.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 3,
+  "id": "s03_taco_float",
+  "t": 5.73,
+  "dur": 1.8,
+  "line": "Eat a taco, float to work.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 4,
+  "id": "s04_chili_clouds",
+  "t": 7.53,
+  "dur": 2.23,
+  "line": "Eat chili, hit the clouds.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 5,
+  "id": "s05_poot_zoom_1",
+  "t": 9.77,
+  "dur": 2.17,
+  "line": "\"Poot, poot, zoom!\"",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "close-up, whip-in, push-in 32 %, shake"
+ },
+ {
+  "n": 6,
+  "id": "s06_cushioned_roofs",
+  "t": 11.93,
+  "dur": 4.03,
+  "line": "Every house has a cushioned roof. Every school hallway has zero ceilings.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 7,
+  "id": "s07_mayor_nora_glides",
+  "t": 15.97,
+  "dur": 3.63,
+  "line": "Even Mayor Nora glides into town hall holding a bean burrito.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 8,
+  "id": "s08_meet_benny",
+  "t": 19.6,
+  "dur": 2.03,
+  "line": "And me? My name is Benny.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "close-up, whip-in, push-in 27 %"
+ },
+ {
+  "n": 9,
+  "id": "s09_benny_cant_fly",
+  "t": 21.63,
+  "dur": 4,
+  "line": "I had a tiny problem. I couldn't fly at all.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 10,
+  "id": "s10_gabe_laughs",
+  "t": 25.63,
+  "dur": 3.5,
+  "line": "My rival Gabe laughed from twenty feet up.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 11,
+  "id": "s11_ground_boy_yell",
+  "t": 29.13,
+  "dur": 5,
+  "line": "\"Stay on the dirt, Ground-Boy!\" he yelled, sipping a hot bowl of spicy chili.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 12,
+  "id": "s12_lantern_race_wide",
+  "t": 34.13,
+  "dur": 6.4,
+  "line": "On Friday afternoon, the town held the Sky-High Lantern Race. First prize was one thousand dollars.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 13,
+  "id": "s13_taco_truck_order",
+  "t": 40.53,
+  "dur": 4.4,
+  "line": "I walked up to the taco truck. \"Give me the triple-bean special,\" I whispered.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 14,
+  "id": "s14_whistle_launch",
+  "t": 44.93,
+  "dur": 4.43,
+  "line": "Five minutes later, the whistle blew. Everyone launched into the golden sunset.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 15,
+  "id": "s15_poot_zoom_2",
+  "t": 49.37,
+  "dur": 1.6,
+  "line": "\"Poot, poot, zoom!\"",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "close-up, whip-in, push-in 33 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "s16_stomach_jet_engine",
+  "t": 50.97,
+  "dur": 4,
+  "line": "My stomach rumbled like a jet engine. Then, nothing.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "close-up, push-in 12 %, shake"
+ },
+ {
+  "n": 17,
+  "id": "s17_stuck_on_grass",
+  "t": 54.97,
+  "dur": 3.4,
+  "line": "I stayed stuck on the grass while Gabe waved from the clock tower.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 18,
+  "id": "s18_suddenly_sneezed",
+  "t": 58.37,
+  "dur": 2,
+  "line": "Suddenly, I sneezed.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 19,
+  "id": "s19_boom_rocket_blast",
+  "t": 60.37,
+  "dur": 7.47,
+  "line": "Boom! One massive blast shot me straight past the lanterns, past the clouds, and right past Gabe's shocked face.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "medium, push-in 10 %, pan/whip, shake"
+ },
+ {
+  "n": 20,
+  "id": "s20_gabe_shocked_scream",
+  "t": 67.83,
+  "dur": 3.63,
+  "line": "\"Wait!\" Gabe screamed. \"How are you going faster than me?\"",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "close-up, whip-in, push-in 43 %"
+ },
+ {
+  "n": 21,
+  "id": "s21_grab_finish_ribbon",
+  "t": 71.47,
+  "dur": 2.73,
+  "line": "I grabbed the finish ribbon hanging off the sunset spire.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 22,
+  "id": "s22_ding_money_rain",
+  "t": 74.2,
+  "dur": 4.17,
+  "line": "Ding! One thousand dollars rained down over the whole crowd.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 23,
+  "id": "s23_gabe_burrito",
+  "t": 78.37,
+  "dur": 3.07,
+  "line": "Now Gabe carries a spare burrito everywhere he goes.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 24,
+  "id": "s24_sky_loop_finale",
+  "t": 81.43,
+  "dur": 3.97,
+  "line": "And in this town, every fart still makes you fly.",
+  "look": "PEACH_HIGHKEY",
+  "set": "skySpire",
+  "camera": "medium, pull-back x1.9, pan/whip, rising"
+ }
+]
