@@ -12,21 +12,21 @@ jobs:
       matrix:
         include:
           - idx: 0
-            range: "0-514"
+            range: "0-286"
           - idx: 1
-            range: "515-1029"
+            range: "287-573"
           - idx: 2
-            range: "1030-1544"
+            range: "574-860"
           - idx: 3
-            range: "1545-2059"
+            range: "861-1147"
           - idx: 4
-            range: "2060-2574"
+            range: "1148-1434"
           - idx: 5
-            range: "2575-3089"
+            range: "1435-1721"
           - idx: 6
-            range: "3090-3604"
+            range: "1722-2008"
           - idx: 7
-            range: "3605-4118"
+            range: "2009-2289"
 
     steps:
       - name: Checkout repository
@@ -55,13 +55,13 @@ jobs:
           sed -i 's/if (post.ao && post.ao.intensity > 0)/if (false \&\& post.ao \&\& post.ao.intensity > 0)/g' src/engine/post/pipeline.ts
 
       - name: Build final.json
-        run: npx tsx scripts/build-video.ts projects/hold-it
+        run: npx tsx scripts/build-video.ts projects/huss-rent
 
       - name: Render chunk ${{ matrix.idx }} (${{ matrix.range }})
         run: |
           mkdir -p out
           npx remotion render src/index.ts Final out/part.mp4 \
-            --props=projects/hold-it/final.json \
+            --props=projects/huss-rent/final.json \
             --frames=${{ matrix.range }} \
             --gl=swangle \
             --concurrency=1 \
@@ -92,10 +92,10 @@ jobs:
           pip install imageio-ffmpeg
           mkdir -p public/audio
           python3 scripts/mix_audio.py \
-            projects/hold-it/audio/narration.wav \
-            projects/hold-it/words.json \
-            public/audio/hold-it.wav \
-            --sounds projects/hold-it/sounds.json
+            projects/huss-rent/audio/narration.wav \
+            projects/huss-rent/words.json \
+            public/audio/huss-rent.wav \
+            --sounds projects/huss-rent/sounds.json
 
       - name: Download all chunks
         uses: actions/download-artifact@v4
@@ -109,11 +109,11 @@ jobs:
             echo "file '../chunks/chunk-$i/part.mp4'" >> chunks/list.txt
           done
           ffmpeg -y -f concat -safe 0 -i chunks/list.txt -c copy out/video_only.mp4
-          ffmpeg -y -i out/video_only.mp4 -i public/audio/hold-it.wav \
-            -c:v copy -c:a aac -b:a 192k -shortest out/hold-it.mp4
+          ffmpeg -y -i out/video_only.mp4 -i public/audio/huss-rent.wav \
+            -c:v copy -c:a aac -b:a 192k -shortest out/huss-rent.mp4
 
       - name: Upload final MP4 artifact
         uses: actions/upload-artifact@v4
         with:
-          name: hold-it-mp4
-          path: out/hold-it.mp4
+          name: huss-rent-mp4
+          path: out/huss-rent.mp4

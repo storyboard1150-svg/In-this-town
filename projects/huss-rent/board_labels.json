@@ -1,0 +1,312 @@
+[
+ {
+  "n": 1,
+  "id": "s01_drone_boulevard",
+  "t": 0,
+  "dur": 3,
+  "line": "In this town, everyone husses to pay rent.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "wide, push-in 20 %, pan/whip"
+ },
+ {
+  "n": 2,
+  "id": "s02_dollars_dont_work",
+  "t": 3,
+  "dur": 3.7,
+  "line": "You see, dollars don't work here. Rent costs breath.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 3,
+  "id": "s03_street_locks_in",
+  "t": 6.7,
+  "dur": 2.77,
+  "line": "Every morning at eight, the whole street locks in.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 4,
+  "id": "s04_taxi_brakes",
+  "t": 9.47,
+  "dur": 2.43,
+  "line": "The taxi driver slams the brakes.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "s05_taxi_huss",
+  "t": 11.9,
+  "dur": 1.63,
+  "line": "\"Huss, huss, huss!\"",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "close-up, whip-in, push-in 31 %"
+ },
+ {
+  "n": 6,
+  "id": "s06_baker_dough",
+  "t": 13.53,
+  "dur": 2.13,
+  "line": "The baker punches bread dough.",
+  "look": "PEACH_HIGHKEY",
+  "set": "bakeryRoom",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 7,
+  "id": "s07_baker_huss",
+  "t": 15.67,
+  "dur": 1.6,
+  "line": "\"Huss, huss, huss!\"",
+  "look": "PEACH_HIGHKEY",
+  "set": "bakeryRoom",
+  "camera": "close-up, whip-in, push-in 31 %"
+ },
+ {
+  "n": 8,
+  "id": "s08_mayor_squats",
+  "t": 17.27,
+  "dur": 2.8,
+  "line": "Even Mayor Gus signs laws while doing squats.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 9,
+  "id": "s09_meet_toby",
+  "t": 20.07,
+  "dur": 1.87,
+  "line": "And me? My name is Toby.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "close-up, whip-in, push-in 24 %"
+ },
+ {
+  "n": 10,
+  "id": "s10_corner_shop",
+  "t": 21.93,
+  "dur": 3.1,
+  "line": "I wore a blue beanie and lived above the loudest corner shop.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 11,
+  "id": "s11_rick_bangs_door",
+  "t": 25.03,
+  "dur": 2.47,
+  "line": "My landlord Rick banged on my door every Friday.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 14 %, shake"
+ },
+ {
+  "n": 12,
+  "id": "s12_rick_pay_up",
+  "t": 27.5,
+  "dur": 3.37,
+  "line": "\"Pay up, Toby! One thousand husses, or you're out!\"",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 13,
+  "id": "s13_toby_skinny_arms",
+  "t": 30.87,
+  "dur": 2.13,
+  "line": "I looked at my skinny arms.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 14,
+  "id": "s14_five_husses_dizzy",
+  "t": 33,
+  "dur": 2.13,
+  "line": "Five husses left me dizzy.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "close-up, push-in 14 %, shake"
+ },
+ {
+  "n": 15,
+  "id": "s15_town_parties",
+  "t": 35.13,
+  "dur": 2.3,
+  "line": "So while everyone went out partying on Friday night,",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 16,
+  "id": "s16_basement_gym_enter",
+  "t": 37.43,
+  "dur": 1.57,
+  "line": "I stayed in the basement gym.",
+  "look": "DUSK_MAGENTA",
+  "set": "basementGym",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 17,
+  "id": "s17_music_sweat",
+  "t": 39,
+  "dur": 2.43,
+  "line": "Music blasted. Sweat poured.",
+  "look": "DUSK_MAGENTA",
+  "set": "basementGym",
+  "camera": "medium, whip-in, push-in 40 %"
+ },
+ {
+  "n": 18,
+  "id": "s18_gym_huss",
+  "t": 41.43,
+  "dur": 1.73,
+  "line": "\"Huss, huss, huss!\"",
+  "look": "DUSK_MAGENTA",
+  "set": "basementGym",
+  "camera": "close-up, push-in 14 %, shake"
+ },
+ {
+  "n": 19,
+  "id": "s19_saturday_grind",
+  "t": 43.17,
+  "dur": 2.27,
+  "line": "Saturday. Nobody saw me.",
+  "look": "DUSK_MAGENTA",
+  "set": "basementGym",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 20,
+  "id": "s20_sunday_smoke",
+  "t": 45.43,
+  "dur": 2.17,
+  "line": "Sunday. My sneakers smoked.",
+  "look": "DUSK_MAGENTA",
+  "set": "basementGym",
+  "camera": "medium, whip-in, push-in 38 %"
+ },
+ {
+  "n": 21,
+  "id": "s21_rick_marches_up",
+  "t": 47.6,
+  "dur": 3.17,
+  "line": "On Monday morning, Rick marched up with a red eviction sticker.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 22,
+  "id": "s22_toby_didnt_blink",
+  "t": 50.77,
+  "dur": 0.9,
+  "line": "I didn't blink.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 23,
+  "id": "s23_freight_train_prep",
+  "t": 51.67,
+  "dur": 3.47,
+  "line": "I dropped into a squat and exhaled like a freight train.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 24,
+  "id": "s24_triple_huss_blast",
+  "t": 55.13,
+  "dur": 1.6,
+  "line": "\"Huss! Huss! Huss!\"",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "close-up, whip-in, push-in 39 %, shake"
+ },
+ {
+  "n": 25,
+  "id": "s25_windows_coins_rain",
+  "t": 56.73,
+  "dur": 3.9,
+  "line": "The windows rattled. Coins rained off the ceiling fan.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 14 %, shake"
+ },
+ {
+  "n": 26,
+  "id": "s26_rick_hits_bench",
+  "t": 60.63,
+  "dur": 2.3,
+  "line": "Rick slid backwards right into a park bench.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 27,
+  "id": "s27_rick_gasps",
+  "t": 62.93,
+  "dur": 2.9,
+  "line": "\"Wait,\" Rick gasped. \"How much rent is that?\"",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 28,
+  "id": "s28_toby_tosses_beanie",
+  "t": 65.83,
+  "dur": 1.8,
+  "line": "I smiled and tossed him my beanie.",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 29,
+  "id": "s29_bought_whole_building",
+  "t": 67.63,
+  "dur": 3.07,
+  "line": "\"I didn't pay my rent, Rick. I bought the whole building.\"",
+  "look": "DUSK_MAGENTA",
+  "set": "hussStreet",
+  "camera": "close-up, push-in 14 %"
+ },
+ {
+  "n": 30,
+  "id": "s30_rick_sweeps_lobby",
+  "t": 70.7,
+  "dur": 2.03,
+  "line": "Now Rick sweeps my lobby every morning.",
+  "look": "PEACH_HIGHKEY",
+  "set": "hussStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 31,
+  "id": "s31_loop_finale",
+  "t": 72.73,
+  "dur": 3.6,
+  "line": "And in this town, everyone still husses to pay rent.",
+  "look": "PEACH_HIGHKEY",
+  "set": "hussStreet",
+  "camera": "wide, pull-back x2.0, pan/whip, rising"
+ }
+]
