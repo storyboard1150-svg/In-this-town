@@ -1,0 +1,272 @@
+[
+ {
+  "n": 1,
+  "id": "s01_town_hook",
+  "t": 0,
+  "dur": 5.77,
+  "line": "In this world, everybody poops normally. You see, nobody thinks twice about it.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tacoPark",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 2,
+  "id": "s02_rumble_bathroom",
+  "t": 5.77,
+  "dur": 2.8,
+  "line": "Feel a rumble, go to the bathroom, done.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 3,
+  "id": "s03_every_house_school",
+  "t": 8.57,
+  "dur": 3.53,
+  "line": "Every house has a toilet. Every school has ten.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 4,
+  "id": "s04_mayor_speech_stall",
+  "t": 12.1,
+  "dur": 3.33,
+  "line": "Even the mayor gives speeches ten feet from a stall.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tacoPark",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 5,
+  "id": "s05_meet_nate",
+  "t": 15.43,
+  "dur": 3.83,
+  "line": "And me? My name is Nate. I used to go right away, too.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 6,
+  "id": "s06_secret_note_sink",
+  "t": 19.27,
+  "dur": 4.33,
+  "line": "Until one Tuesday morning, I found a secret note taped behind the gym sink.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "close-up, push-in 18 %"
+ },
+ {
+  "n": 7,
+  "id": "s07_hundred_dollar_rule",
+  "t": 23.6,
+  "dur": 5.77,
+  "line": "It had one rule. Hold it for two hours, and you earn one hundred dollars.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 8,
+  "id": "s08_thought_prank_test",
+  "t": 29.37,
+  "dur": 3.2,
+  "line": "I thought it was a prank. So I tested it.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 9,
+  "id": "s09_nine_oclock_rumble",
+  "t": 32.57,
+  "dur": 4.6,
+  "line": "At nine o'clock, my stomach rumbled. I gripped my desk and stayed put.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 10,
+  "id": "s10_brett_teases",
+  "t": 37.17,
+  "dur": 2.9,
+  "line": "My friend Brett laughed and called me Stiff-Legs.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 11,
+  "id": "s11_brett_yells",
+  "t": 40.07,
+  "dur": 3.8,
+  "line": "\"Just go, Nate!\" Brett yelled. \"Why are you sweating?\"",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 12,
+  "id": "s12_janitor_nods",
+  "t": 43.87,
+  "dur": 4.5,
+  "line": "Only the school janitor nodded at me. He leaned on his mop and smiled.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 13,
+  "id": "s13_janitor_warning",
+  "t": 48.37,
+  "dur": 2.63,
+  "line": "\"Patience pays, kid. Just avoid iced coffee.\"",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 14,
+  "id": "s14_eleven_ding",
+  "t": 51,
+  "dur": 5.9,
+  "line": "At eleven o'clock sharp, my pocket vibrated. Ding! A crisp hundred-dollar bill",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "close-up, whip-in, push-in 37 %"
+ },
+ {
+  "n": 15,
+  "id": "s15_jaw_floor",
+  "t": 56.9,
+  "dur": 5.57,
+  "line": "slid straight out of thin air onto my math notebook. My jaw hit the floor.",
+  "look": "PEACH_HIGHKEY",
+  "set": "schoolRoom",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 16,
+  "id": "s16_taco_contest_wide",
+  "t": 62.47,
+  "dur": 5.17,
+  "line": "Then on Friday afternoon, the whole town lined up for the annual taco eating contest.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tacoPark",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 17,
+  "id": "s17_salsa_lemonade",
+  "t": 67.63,
+  "dur": 5.7,
+  "line": "Hot salsa steamed on long picnic tables. Free lemonade filled huge glass jugs.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tacoPark",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 18,
+  "id": "s18_nate_easy_money",
+  "t": 73.33,
+  "dur": 6.63,
+  "line": "I walked up smiling. Easy money. If two hours paid a hundred bucks, maybe four hours paid double.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tacoPark",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 19,
+  "id": "s19_three_spicy_tacos",
+  "t": 79.97,
+  "dur": 3.77,
+  "line": "I ate three spicy tacos and sat right down on the wooden bench.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tacoPark",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 20,
+  "id": "s20_rumble_thunder",
+  "t": 83.73,
+  "dur": 6.3,
+  "line": "Thirty minutes in, my stomach made a sound like thunder. Rumble, rumble, rumble!",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "close-up, push-in 12 %, shake"
+ },
+ {
+  "n": 21,
+  "id": "s21_brett_fourth_taco",
+  "t": 90.03,
+  "dur": 3.7,
+  "line": "Brett cheered next to me, waving a fourth taco in my face.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 22,
+  "id": "s22_stare_clock_tower",
+  "t": 93.73,
+  "dur": 5.8,
+  "line": "I clenched my knees. I stared at the clock tower. Five more minutes to two hours.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "wide, push-in 16 %"
+ },
+ {
+  "n": 23,
+  "id": "s23_mayor_iced_coffee",
+  "t": 99.53,
+  "dur": 7.3,
+  "line": "Suddenly, Mayor Hank walked over and handed me a giant cup of free iced coffee. \"Drink up, champion!\" he boomed.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 24,
+  "id": "s24_tiny_sip_flashback",
+  "t": 106.83,
+  "dur": 8.03,
+  "line": "Everyone watched. I couldn't say no. I took one tiny sip. Patience pays, kid. Just avoid iced coffee.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "close-up, push-in 14 %"
+ },
+ {
+  "n": 25,
+  "id": "s25_cold_sweat_rocket",
+  "t": 114.87,
+  "dur": 6.3,
+  "line": "My eyes went wide. Cold sweat ran down my forehead. I bolted for the park bathroom like a rocket.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, push-in 10 %, pan/whip, shake"
+ },
+ {
+  "n": 26,
+  "id": "s26_ding_hundred_save",
+  "t": 121.17,
+  "dur": 8.1,
+  "line": "One second before the door slammed shut, my pocket buzzed. Ding! One crisp hundred dropped into my hand right before I burst inside.",
+  "look": "DUSK_MAGENTA",
+  "set": "tacoPark",
+  "camera": "medium, whip-in, push-in 37 %"
+ },
+ {
+  "n": 27,
+  "id": "s27_taco_truck_coda",
+  "t": 129.27,
+  "dur": 8.03,
+  "line": "I never tried for four hours again. Now whenever I see a taco truck, I check my wallet first.",
+  "look": "PEACH_HIGHKEY",
+  "set": "tacoPark",
+  "camera": "medium, push-in 10 %"
+ }
+]

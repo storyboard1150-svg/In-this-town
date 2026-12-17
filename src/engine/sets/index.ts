@@ -14,6 +14,8 @@ import { buildNightField, NIGHT_FIELD_DEFAULTS, type NightFieldParams } from "./
 import { buildLanternBridge } from "./lanternBridge";
 import { buildBarberShop } from "./barberShop";
 import { buildWinterBridge, type WinterBridgeParams } from "./winterBridge";
+import { buildSchoolRoom, type SchoolRoomParams } from "./schoolRoom";
+import { buildTacoPark, type TacoParkParams } from "./tacoPark";
 
 /** a set may return effects it placed itself (e.g. flames on its fire bowls); the shot updates them every frame */
 export type SetBuilder = (scene: THREE.Scene, params: Record<string, unknown>, seed: number) => void | Vfx[];
@@ -58,3 +60,6 @@ sets.add("lanternBridge", (scene) => buildLanternBridge(scene));
 
 sets.add("barberShop", (scene) => buildBarberShop(scene));
 sets.add("winterBridge", (scene, p) => buildWinterBridge(scene, p as WinterBridgeParams));
+
+sets.add("schoolRoom", (scene, p) => buildSchoolRoom(scene, p as SchoolRoomParams));
+sets.add("tacoPark", (scene, p) => buildTacoPark(scene, p as TacoParkParams));
