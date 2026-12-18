@@ -32,6 +32,12 @@ export const actorSpec = z.object({
   /** item carried in the right hand */
   prop: z.enum(["spear"]).optional(),
   propColor: z.string().optional(),
+  /** uniform size multiplier (default 1) */
+  scale: z.number().min(0.05).max(12).optional(),
+  /** animated scale keyframes: linear interpolation between local frames f */
+  scales: z.array(z.object({ f: z.number(), v: z.number().min(0.05).max(12) }).strict()).optional(),
+  /** vertical lift off the ground in studs (e.g. standing on a roof) */
+  yOffset: z.number().optional(),
 }).strict();
 
 export const shotSpec = z.object({

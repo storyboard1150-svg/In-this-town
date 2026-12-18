@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "skin": "#ecc7a8",
+    "hair": { "style": "sidePart", "color": "#5e3620" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#149e8a", "strip": "#fff4dc", "trim": "#0c5e52" },
+      "sleeves": { "color": "#149e8a", "length": 1, "cuff": "#fff4dc" },
+      "legs": { "color": "#242c3b", "length": 1, "shoes": "#141821" }
+    }
+  },
+  "bruno": {
+    "skin": "#dfb191",
+    "hair": { "style": "curly", "color": "#261d18" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#c9362b", "trim": "#fff2db" },
+      "sleeves": { "color": "#c9362b", "length": 1, "cuff": "#fff2db" },
+      "legs": { "color": "#22242c", "length": 1, "shoes": "#14151a" }
+    }
+  },
+  "mayor": {
+    "skin": "#d6a480",
+    "hair": { "style": "bob", "color": "#d6dbe3" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#1e3d6b", "trim": "#edc24c" },
+      "sleeves": { "color": "#1e3d6b", "length": 1, "cuff": "#edc24c" },
+      "legs": { "color": "#182130", "length": 1, "shoes": "#10141c" }
+    }
+  },
+  "crowd_a": {
+    "skin": "#e8c4a2",
+    "hair": { "style": "ponytail", "color": "#231a14" },
+    "outfit": {
+      "torso": { "kind": "plaid", "color": "#e0a92b", "color2": "#f2d479" },
+      "sleeves": { "color": "#e0a92b", "length": 1 },
+      "legs": { "color": "#252936", "length": 1, "shoes": "#14161c" }
+    }
+  },
+  "crowd_b": {
+    "skin": "#a66d48",
+    "hair": { "style": "curly", "color": "#1f1713" },
+    "outfit": {
+      "torso": { "kind": "stripes", "color": "#7a3fa6", "color2": "#f0e4f7", "bands": 4 },
+      "sleeves": { "color": "#7a3fa6", "length": 1, "cuff": "#f0e4f7" },
+      "legs": { "color": "#222630", "length": 1, "shoes": "#13151b" }
+    }
+  },
+  "crowd_c": {
+    "skin": "#eed1b8",
+    "hair": { "style": "long", "color": "#9e482b" },
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#2c64b5" },
+      "sleeves": { "color": "#2c64b5", "length": 1 },
+      "legs": { "color": "#242733", "length": 1, "shoes": "#14161e" }
+    }
+  }
+}

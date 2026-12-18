@@ -38,7 +38,10 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
     for (const c of a.clips ?? []) clips.get(c.clip); // fail early on unknown clips
     for (const f of a.faces ?? []) if (!EXPRESSIONS[f.v]) throw new Error(`shot ${spec.id}: unknown expression "${f.v}"`);
     const av = new Avatar(def, a.faces?.[0]?.v ?? "neutralTalk");
-    av.root.position.set(a.pos[0], 0, a.pos[1]);
+    const initScale = a.scales?.length ? a.scales[0].v : (a.scale ?? 1);
+    const y0 = a.yOffset ?? 0;
+    av.root.position.set(a.pos[0], y0, a.pos[1]);
+    av.root.scale.setScalar(initScale);
     av.root.rotation.y = THREE.MathUtils.degToRad(a.yaw ?? 0);
     scene.add(av.root);
     if (a.prop === "spear") {
@@ -90,7 +93,25 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
   const update = (local: number) => {
     actors.forEach(({ av, a, at, blob, path }, ai) => {
       const [x, z, dist, heading] = at(local);
-      av.root.position.set(x, 0, z); av.root.rotation.y = heading; blob.position.set(x, 0.02, z);
+      let sc = a.scale ?? 1;
+      if (a.scales && a.scales.length > 0) {
+        const ks = a.scales;
+        if (local <= ks[0].f) sc = ks[0].v;
+        else if (local >= ks[ks.length - 1].f) sc = ks[ks.length - 1].v;
+        else {
+          for (let i = 1; i < ks.length; i++) {
+            if (local <= ks[i].f) {
+              const p = ks[i - 1], q = ks[i];
+              const u = q.f === p.f ? 1 : (local - p.f) / (q.f - p.f);
+              sc = p.v + (q.v - p.v) * u;
+              break;
+            }
+          }
+        }
+      }
+      const yo = a.yOffset ?? 0;
+      av.root.position.set(x, yo, z); av.root.scale.setScalar(sc); av.root.rotation.y = heading;
+      blob.position.set(x, yo + 0.02, z); blob.scale.setScalar(sc);
       const pose: Pose = {};
       for (const c of [...(a.clips ?? [])].sort((p, q) => p.at - q.at)) if (local >= c.at) {
         // a walker's steps follow the ground: the loop advances with the distance covered, not with time
