@@ -1,15 +1,23 @@
-// The finished video: 3D reel + captions + audio. Layer order as measured: render (with shake and motion blur) →
-// captions on top → encode. The audio is one pre-mixed file (voice + music bed), which stops dead where the mix ends.
+// The finished video: 3D reel + Game UI overlays + captions + audio. Layer order: render (with shake and motion blur) →
+// Game UI cards → captions on top → encode. The audio is one pre-mixed file (voice + music bed), which stops dead where the mix ends.
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { CanvasHost } from "./CanvasHost";
 import { Captions, type Caption } from "./Captions";
+import { GameUI, type GameUIItem } from "./GameUI";
 
-export type FinalProps = { shots: Record<string, unknown>; captions: Caption[]; audio?: string; scale?: number };
+export type FinalProps = {
+  shots: Record<string, unknown>;
+  captions: Caption[];
+  ui?: GameUIItem[];
+  audio?: string;
+  scale?: number;
+};
 
-export const Final: React.FC<FinalProps> = ({ shots, captions, audio, scale }) => (
+export const Final: React.FC<FinalProps> = ({ shots, captions, ui, audio, scale }) => (
   <AbsoluteFill style={{ background: "#000" }}>
     <CanvasHost program="reel" props={shots} scale={scale} />
+    <GameUI items={ui} />
     <Captions captions={captions} />
     {audio ? <Audio src={staticFile(audio)} /> : null}
   </AbsoluteFill>

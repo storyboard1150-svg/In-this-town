@@ -1,0 +1,114 @@
+[
+  {
+    "f": 0,
+    "end": 100,
+    "kind": "stat",
+    "color": "gold",
+    "label": "TOWN RULE",
+    "title": "+POWER PER STEP",
+    "sub": "WALK \u2022 TRAIN \u2022 DOMINATE"
+  },
+  {
+    "f": 131,
+    "end": 218,
+    "kind": "stat",
+    "color": "green",
+    "label": "COMMON BOOTS",
+    "title": "+10 POWER / STEP"
+  },
+  {
+    "f": 371,
+    "end": 560,
+    "kind": "stat",
+    "color": "gold",
+    "label": "LEGENDARY BOOTS",
+    "title": "+500 POWER / STEP",
+    "sub": "ROYAL CHAMPION \u2022 7 GENERATIONS"
+  },
+  {
+    "f": 679,
+    "end": 782,
+    "kind": "stat",
+    "color": "cyan",
+    "label": "LIGHTNING BOOTS",
+    "title": "+100 POWER / STEP",
+    "sub": "RARE ROLL"
+  },
+  {
+    "f": 838,
+    "end": 952,
+    "kind": "stat",
+    "color": "red",
+    "label": "BROKEN SANDALS",
+    "title": "+0.1 POWER / STEP",
+    "sub": "COMMON TRASH"
+  },
+  {
+    "f": 1122,
+    "end": 1231,
+    "kind": "bar",
+    "color": "cyan",
+    "label": "SKY TOWER",
+    "title": "1,000 STEPS",
+    "barFrom": 0,
+    "barTo": 42
+  },
+  {
+    "f": 1231,
+    "end": 1336,
+    "kind": "bar",
+    "color": "green",
+    "label": "CLIMBING...",
+    "title": "STEP 1,000 / 1,000",
+    "barFrom": 42,
+    "barTo": 100
+  },
+  {
+    "f": 1336,
+    "end": 1402,
+    "kind": "system",
+    "color": "cyan",
+    "label": "SYSTEM",
+    "title": "NEW ALERT RECEIVED"
+  },
+  {
+    "f": 1402,
+    "end": 1537,
+    "kind": "system",
+    "color": "green",
+    "label": "SECRET MILESTONE",
+    "title": "POWER x10 FOREVER!",
+    "sub": "PERMANENT UPGRADE"
+  },
+  {
+    "f": 1537,
+    "end": 1630,
+    "kind": "counter",
+    "color": "gold",
+    "label": "SANDAL MULTIPLIER",
+    "title": "+1.00",
+    "to": 1.0,
+    "prefix": "+",
+    "suffix": " / STEP",
+    "decimals": 2,
+    "from": 0.1
+  },
+  {
+    "f": 1678,
+    "end": 1806,
+    "kind": "system",
+    "color": "purple",
+    "label": "HIDDEN PASSIVE",
+    "title": "x2 EVERY 1,000 STEPS",
+    "sub": "INFINITE SCALING \u221e"
+  },
+  {
+    "f": 1806,
+    "end": 1920,
+    "kind": "stat",
+    "color": "gold",
+    "label": "PART 1 COMPLETE",
+    "title": "ROYAL TOURNAMENT",
+    "sub": "FOLLOW FOR PART 2 \ud83d\udd25"
+  }
+]

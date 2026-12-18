@@ -21,6 +21,7 @@ import { buildBakeryRoom } from "./bakeryRoom";
 import { buildBasementGym } from "./basementGym";
 import { buildSkySpire, type SkySpireParams } from "./skySpire";
 import { buildFestivalPlaza, type FestivalPlazaParams } from "./festivalPlaza";
+import { buildRoyalKingdom, type RoyalKingdomParams } from "./royalKingdom";
 
 /** a set may return effects it placed itself (e.g. flames on its fire bowls); the shot updates them every frame */
 export type SetBuilder = (scene: THREE.Scene, params: Record<string, unknown>, seed: number) => void | Vfx[];
@@ -76,3 +77,5 @@ sets.add("basementGym", (scene) => buildBasementGym(scene));
 sets.add("skySpire", (scene, p) => buildSkySpire(scene, p as SkySpireParams));
 
 sets.add("festivalPlaza", (scene, p) => buildFestivalPlaza(scene, p as FestivalPlazaParams));
+
+sets.add("royalKingdom", (scene, p) => buildRoyalKingdom(scene, p as RoyalKingdomParams));

@@ -12,21 +12,21 @@ jobs:
       matrix:
         include:
           - idx: 0
-            range: "0-306"
+            range: "0-242"
           - idx: 1
-            range: "307-613"
+            range: "243-484"
           - idx: 2
-            range: "614-920"
+            range: "485-726"
           - idx: 3
-            range: "921-1227"
+            range: "727-968"
           - idx: 4
-            range: "1228-1534"
+            range: "969-1210"
           - idx: 5
-            range: "1535-1841"
+            range: "1211-1452"
           - idx: 6
-            range: "1842-2147"
+            range: "1453-1694"
           - idx: 7
-            range: "2148-2453"
+            range: "1695-1936"
 
     steps:
       - name: Checkout repository
@@ -54,14 +54,16 @@ jobs:
           sed -i 's/samples: [0-9]*/samples: 0/g' src/engine/post/pipeline.ts
           sed -i 's/if (post.ao && post.ao.intensity > 0)/if (false \&\& post.ao \&\& post.ao.intensity > 0)/g' src/engine/post/pipeline.ts
 
-      - name: Build final.json
-        run: npx tsx scripts/build-video.ts projects/shrink-town
+      - name: Build final.json and attach GameUI overlays
+        run: |
+          npx tsx scripts/build-video.ts projects/step-power
+          python3 projects/step-power/attach_ui.py
 
       - name: Render chunk ${{ matrix.idx }} (${{ matrix.range }})
         run: |
           mkdir -p out
           npx remotion render src/index.ts Final out/part.mp4 \
-            --props=projects/shrink-town/final.json \
+            --props=projects/step-power/final.json \
             --frames=${{ matrix.range }} \
             --gl=swangle \
             --concurrency=1 \
@@ -92,10 +94,10 @@ jobs:
           pip install imageio-ffmpeg
           mkdir -p public/audio
           python3 scripts/mix_audio.py \
-            projects/shrink-town/audio/narration.wav \
-            projects/shrink-town/words.json \
-            public/audio/shrink-town.wav \
-            --sounds projects/shrink-town/sounds.json
+            projects/step-power/audio/narration.wav \
+            projects/step-power/words.json \
+            public/audio/step-power.wav \
+            --sounds projects/step-power/sounds.json
 
       - name: Download all chunks
         uses: actions/download-artifact@v4
@@ -109,11 +111,11 @@ jobs:
             echo "file '../chunks/chunk-$i/part.mp4'" >> chunks/list.txt
           done
           ffmpeg -y -f concat -safe 0 -i chunks/list.txt -c copy out/video_only.mp4
-          ffmpeg -y -i out/video_only.mp4 -i public/audio/shrink-town.wav \
-            -c:v copy -c:a aac -b:a 192k -shortest out/shrink-town.mp4
+          ffmpeg -y -i out/video_only.mp4 -i public/audio/step-power.wav \
+            -c:v copy -c:a aac -b:a 192k -shortest out/step-power.mp4
 
       - name: Upload final MP4 artifact
         uses: actions/upload-artifact@v4
         with:
-          name: shrink-town-mp4
-          path: out/shrink-town.mp4
+          name: step-power-mp4
+          path: out/step-power.mp4
