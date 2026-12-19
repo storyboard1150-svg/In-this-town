@@ -30,7 +30,7 @@ export const actorSpec = z.object({
   blink: z.boolean().optional(),
   contactShadow: z.number().min(0).max(1).optional(),
   /** item carried in the right hand */
-  prop: z.enum(["spear"]).optional(),
+  prop: z.enum(["spear", "swordGold", "swordBlue", "swordRusty", "swordWood", "cableGold", "cableBlue"]).optional(),
   propColor: z.string().optional(),
   /** uniform size multiplier (default 1) */
   scale: z.number().min(0.05).max(12).optional(),
@@ -38,6 +38,10 @@ export const actorSpec = z.object({
   scales: z.array(z.object({ f: z.number(), v: z.number().min(0.05).max(12) }).strict()).optional(),
   /** vertical lift off the ground in studs (e.g. standing on a roof) */
   yOffset: z.number().optional(),
+  /** floating 3D battery percentage badge above head (0-100) */
+  battery: z.number().min(0).max(100).optional(),
+  /** animated battery percentage keyframes */
+  batteries: z.array(z.object({ f: z.number(), v: z.number().min(0).max(100) }).strict()).optional(),
 }).strict();
 
 export const shotSpec = z.object({

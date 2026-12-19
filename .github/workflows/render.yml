@@ -12,21 +12,21 @@ jobs:
       matrix:
         include:
           - idx: 0
-            range: "0-242"
+            range: "0-160"
           - idx: 1
-            range: "243-484"
+            range: "161-321"
           - idx: 2
-            range: "485-726"
+            range: "322-482"
           - idx: 3
-            range: "727-968"
+            range: "483-643"
           - idx: 4
-            range: "969-1210"
+            range: "644-804"
           - idx: 5
-            range: "1211-1452"
+            range: "805-965"
           - idx: 6
-            range: "1453-1694"
+            range: "966-1126"
           - idx: 7
-            range: "1695-1936"
+            range: "1127-1285"
 
     steps:
       - name: Checkout repository
@@ -56,14 +56,14 @@ jobs:
 
       - name: Build final.json and attach GameUI overlays
         run: |
-          npx tsx scripts/build-video.ts projects/step-power
-          python3 projects/step-power/attach_ui.py
+          npx tsx scripts/build-video.ts projects/battery-town
+          python3 projects/battery-town/attach_ui.py
 
       - name: Render chunk ${{ matrix.idx }} (${{ matrix.range }})
         run: |
           mkdir -p out
           npx remotion render src/index.ts Final out/part.mp4 \
-            --props=projects/step-power/final.json \
+            --props=projects/battery-town/final.json \
             --frames=${{ matrix.range }} \
             --gl=swangle \
             --concurrency=1 \
@@ -94,10 +94,10 @@ jobs:
           pip install imageio-ffmpeg
           mkdir -p public/audio
           python3 scripts/mix_audio.py \
-            projects/step-power/audio/narration.wav \
-            projects/step-power/words.json \
-            public/audio/step-power.wav \
-            --sounds projects/step-power/sounds.json
+            projects/battery-town/audio/narration.wav \
+            projects/battery-town/words.json \
+            public/audio/battery-town.wav \
+            --sounds projects/battery-town/sfx_cues.json
 
       - name: Download all chunks
         uses: actions/download-artifact@v4
@@ -111,11 +111,11 @@ jobs:
             echo "file '../chunks/chunk-$i/part.mp4'" >> chunks/list.txt
           done
           ffmpeg -y -f concat -safe 0 -i chunks/list.txt -c copy out/video_only.mp4
-          ffmpeg -y -i out/video_only.mp4 -i public/audio/step-power.wav \
-            -c:v copy -c:a aac -b:a 192k -shortest out/step-power.mp4
+          ffmpeg -y -i out/video_only.mp4 -i public/audio/battery-town.wav \
+            -c:v copy -c:a aac -b:a 192k -shortest out/battery-town.mp4
 
       - name: Upload final MP4 artifact
         uses: actions/upload-artifact@v4
         with:
-          name: step-power-mp4
-          path: out/step-power.mp4
+          name: battery-town-mp4
+          path: out/battery-town.mp4

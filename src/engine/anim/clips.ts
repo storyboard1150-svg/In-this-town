@@ -58,6 +58,72 @@ clips.add("runLeaning", {
   },
 });
 
+clips.add("holdSword", {
+  loop: true, period: 30,
+  tracks: {
+    "R.shoulderPitch": [{ f: 0, v: 88 }, { f: 15, v: 93, ease: "sine" }, { f: 30, v: 88, ease: "sine" }],
+    "R.shoulderRoll": [{ f: 0, v: 10 }],
+    "L.shoulderPitch": [{ f: 0, v: 16 }, { f: 15, v: 12, ease: "sine" }, { f: 30, v: 16, ease: "sine" }],
+    "L.shoulderRoll": [{ f: 0, v: 8 }],
+    torsoPitch: [{ f: 0, v: 4 }, { f: 15, v: 6, ease: "sine" }, { f: 30, v: 4, ease: "sine" }],
+  },
+});
+clips.add("slash", {
+  loop: true, period: 16,
+  tracks: {
+    "R.shoulderPitch": [{ f: 0, v: 104 }, { f: 5, v: 78, ease: "snap" }, { f: 11, v: 118, ease: "smooth" }, { f: 16, v: 104 }],
+    "R.shoulderRoll": [{ f: 0, v: 12 }, { f: 5, v: 18, ease: "snap" }, { f: 11, v: 10, ease: "smooth" }, { f: 16, v: 12 }],
+    torsoPitch: [{ f: 0, v: 2 }, { f: 5, v: 12, ease: "snap" }, { f: 11, v: -2, ease: "smooth" }, { f: 16, v: 2 }],
+    "L.shoulderPitch": [{ f: 0, v: 18 }, { f: 5, v: -12, ease: "sine" }, { f: 16, v: 18, ease: "sine" }],
+  },
+});
+clips.add("holdUp", {
+  loop: true, period: 24,
+  tracks: {
+    "R.shoulderPitch": [{ f: 0, v: 128 }, { f: 12, v: 136, ease: "sine" }, { f: 24, v: 128, ease: "sine" }],
+    "R.shoulderRoll": [{ f: 0, v: 16 }],
+    "L.shoulderRoll": [{ f: 0, v: 12 }],
+    headPitch: [{ f: 0, v: -4 }, { f: 12, v: 0, ease: "sine" }, { f: 24, v: -4, ease: "sine" }],
+  },
+});
+clips.add("sadSlump", {
+  loop: true, period: 30,
+  tracks: {
+    torsoPitch: [{ f: 0, v: 14 }, { f: 15, v: 18, ease: "sine" }, { f: 30, v: 14, ease: "sine" }],
+    headPitch: [{ f: 0, v: 24 }, { f: 15, v: 28, ease: "sine" }, { f: 30, v: 24, ease: "sine" }],
+    ...both("shoulderPitch", [{ f: 0, v: 12 }]),
+    ...both("shoulderRoll", [{ f: 0, v: 4 }]),
+  },
+});
+clips.add("tiredWipe", {
+  loop: true, period: 22,
+  tracks: {
+    torsoPitch: [{ f: 0, v: 16 }, { f: 11, v: 24, ease: "sine" }, { f: 22, v: 16, ease: "sine" }],
+    headPitch: [{ f: 0, v: 14 }, { f: 11, v: 20, ease: "sine" }, { f: 22, v: 14, ease: "sine" }],
+    "R.shoulderPitch": [{ f: 0, v: 135 }, { f: 11, v: 150, ease: "sine" }, { f: 22, v: 135, ease: "sine" }],
+    "R.shoulderRoll": [{ f: 0, v: 30 }, { f: 11, v: 10, ease: "sine" }, { f: 22, v: 30, ease: "sine" }],
+  },
+});
+clips.add("fistPump", {
+  loop: true, period: 14,
+  tracks: {
+    "R.shoulderPitch": [{ f: 0, v: 125 }, { f: 7, v: 168, ease: "backOut" }, { f: 14, v: 125, ease: "sine" }],
+    "R.shoulderRoll": [{ f: 0, v: 14 }],
+    "L.shoulderPitch": [{ f: 0, v: 35 }, { f: 7, v: 15, ease: "sine" }, { f: 14, v: 35, ease: "sine" }],
+    torsoPitch: [{ f: 0, v: 6 }, { f: 7, v: -6, ease: "sine" }, { f: 14, v: 6, ease: "sine" }],
+    rootY: [{ f: 0, v: 0 }, { f: 7, v: 0.14, ease: "sine" }, { f: 14, v: 0, ease: "sine" }],
+  },
+});
+clips.add("laughBounce", {
+  loop: true, period: 10,
+  tracks: {
+    torsoPitch: [{ f: 0, v: -6 }, { f: 5, v: 8, ease: "sine" }, { f: 10, v: -6, ease: "sine" }],
+    headPitch: [{ f: 0, v: -12 }, { f: 5, v: -4, ease: "sine" }, { f: 10, v: -12, ease: "sine" }],
+    "R.shoulderPitch": [{ f: 0, v: 85 }, { f: 5, v: 102, ease: "sine" }, { f: 10, v: 85, ease: "sine" }],
+    rootY: [{ f: 0, v: 0 }, { f: 5, v: 0.12, ease: "sine" }, { f: 10, v: 0, ease: "sine" }],
+  },
+});
+
 /** pose of a clip at local frame f (frames since the clip started). Pure and seekable. */
 export const evalClip = (id: string, f: number): Pose => {
   const c = clips.get(id);

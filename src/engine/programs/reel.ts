@@ -58,6 +58,116 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       g.position.set(-0.05, 0, 0.66); // measured on f01779: the pole stands 1.55 studs from the body centre, in front of the arm
       g.traverse((o) => { o.castShadow = true; });
       hand.add(g);
+    } else if (a.prop === "swordGold" || a.prop === "swordBlue" || a.prop === "swordRusty" || a.prop === "swordWood") {
+      const hand = av.handAnchor("R"), g = new THREE.Group();
+      const palette = {
+        swordGold: { blade: "#ffd43b", edge: "#b56900", core: "#fff7bf", rust: false, emissive: "#ffb703", ei: 0.72, guard: "#c98600", hilt: "#4a2e14", ring: "#ffd43b", len: 5.4, wid: 0.92 },
+        swordBlue: { blade: "#5ce1ff", edge: "#0f6e96", core: "#e6fcff", rust: false, emissive: "#00b4d8", ei: 0.78, guard: "#263c6e", hilt: "#1b2436", ring: "#5ce1ff", len: 4.8, wid: 0.78 },
+        swordRusty: { blade: "#8f949c", edge: "#464a52", core: "#38d9ff", rust: true, emissive: "#000000", ei: 0.0, guard: "#3d342d", hilt: "#2e241d", ring: "#59483b", len: 3.35, wid: 0.72 },
+        swordWood: { blade: "#a67746", edge: "#6b4722", core: "#c99b68", rust: false, emissive: "#000000", ei: 0.0, guard: "#6e4b28", hilt: "#472f19", ring: "#8f6134", len: 3.9, wid: 0.66 },
+      }[a.prop];
+
+      // Procedural blade CanvasTexture: beveled dark edge, metallic body, rust patches (if rusty), glowing rune core!
+      const cv = document.createElement("canvas");
+      cv.width = 128; cv.height = 512;
+      const ctx = cv.getContext("2d")!;
+      ctx.fillStyle = palette.edge;
+      ctx.fillRect(0, 0, 128, 512);
+      ctx.fillStyle = palette.blade;
+      ctx.fillRect(16, 12, 96, 492);
+      // Glowing rune / fuller center strip
+      ctx.fillStyle = palette.core;
+      ctx.fillRect(54, 48, 20, 380);
+      if (palette.rust) {
+        // Chunky pixel-style rust orange-brown patches along blade edges
+        const rustSpots = [[14, 90, 34, 46], [78, 160, 36, 52], [18, 270, 42, 38], [66, 340, 46, 56], [26, 410, 30, 42], [80, 70, 30, 34]];
+        for (const [rx, ry, rw, rh] of rustSpots) {
+          ctx.fillStyle = "#9c5222";
+          ctx.fillRect(rx, ry, rw, rh);
+          ctx.fillStyle = "#6e3413";
+          ctx.fillRect(rx + 6, ry + 8, rw - 12, rh - 16);
+        }
+      }
+      const bTex = new THREE.CanvasTexture(cv);
+      bTex.colorSpace = THREE.SRGBColorSpace;
+      const bladeMat = new THREE.MeshStandardMaterial({
+        map: bTex,
+        emissive: palette.rust ? "#0d3d4a" : palette.emissive,
+        emissiveIntensity: palette.rust ? 0.35 : palette.ei,
+        roughness: palette.rust ? 0.55 : 0.22,
+        metalness: palette.rust ? 0.52 : 0.65,
+      });
+      const guardMat = new THREE.MeshStandardMaterial({ color: palette.guard, roughness: 0.38, metalness: 0.55 });
+      const hiltMat = new THREE.MeshStandardMaterial({ color: palette.hilt, roughness: 0.85 });
+      const ringMat = new THREE.MeshStandardMaterial({ color: palette.ring, roughness: 0.45, metalness: 0.4 });
+      const coreGlowMat = new THREE.MeshStandardMaterial({ color: palette.core, emissive: palette.core, emissiveIntensity: 0.9, roughness: 0.2 });
+
+      // Chunky segmented handle + tilted diamond pommel
+      const handle = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.28, 1.35), hiltMat);
+      handle.position.set(0, 0, 0.05);
+      for (const rz of [-0.36, 0.0, 0.36]) {
+        const ring = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.36, 0.14), ringMat);
+        ring.position.set(0, 0, rz);
+        g.add(ring);
+      }
+      const pommel = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.42, 0.42), guardMat);
+      pommel.position.set(0, 0, -0.74);
+      pommel.rotation.x = Math.PI / 4;
+      const pommelGem = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.26, 0.26), coreGlowMat);
+      pommelGem.position.set(0, 0, -0.74);
+      pommelGem.rotation.x = Math.PI / 4;
+
+      // Chunky thick crossguard with side caps
+      const guard = new THREE.Mesh(new THREE.BoxGeometry(palette.wid * 2.25, 0.42, 0.46), guardMat);
+      guard.position.set(0, 0, 0.88);
+      for (const sx of [-1, 1]) {
+        const capM = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.54, 0.54), guardMat);
+        capM.position.set(sx * palette.wid * 1.15, 0, 0.88);
+        g.add(capM);
+      }
+
+      // Broad chunky voxel blade + glowing fuller center strip + sharp tip
+      const blade = new THREE.Mesh(new THREE.BoxGeometry(palette.wid, 0.26, palette.len), bladeMat);
+      blade.position.set(0, 0, 1.1 + palette.len / 2);
+      const fuller = new THREE.Mesh(new THREE.BoxGeometry(palette.wid * 0.24, 0.31, palette.len * 0.65), coreGlowMat);
+      fuller.position.set(0, 0, 1.1 + palette.len * 0.38);
+      const tip = new THREE.Mesh(new THREE.ConeGeometry(palette.wid * 0.58, 0.95, 4), bladeMat);
+      tip.position.set(0, 0, 1.1 + palette.len + 0.46);
+      tip.rotation.x = Math.PI / 2; tip.rotation.y = Math.PI / 4;
+      tip.scale.set(1.0, 1.0, 0.45);
+
+      g.add(handle, pommel, pommelGem, guard, blade, fuller, tip);
+      // Extend straight FORWARD out of the fist (toward enemy when shoulderPitch ~ 88)
+      g.position.set(0, -0.58, 0.12);
+      g.rotation.set(Math.PI / 2, 0, 0);
+      g.traverse((o) => { o.castShadow = true; });
+      hand.add(g);
+    } else if (a.prop === "cableGold" || a.prop === "cableBlue") {
+      const hand = av.handAnchor("R"), g = new THREE.Group();
+      const isGold = a.prop === "cableGold";
+      const glowHex = isGold ? "#ffd43b" : "#38bdf8";
+      const bodyHex = isGold ? "#f59e0b" : "#0284c7";
+      const wireMat = new THREE.MeshStandardMaterial({ color: bodyHex, emissive: glowHex, emissiveIntensity: 1.05, roughness: 0.25, metalness: 0.4 });
+      const headMat = new THREE.MeshStandardMaterial({ color: "#e2e8f0", roughness: 0.28, metalness: 0.7 });
+      const ringMat = new THREE.MeshStandardMaterial({ color: glowHex, emissive: glowHex, emissiveIntensity: 1.4, roughness: 0.15 });
+      // Coiled glowing cable emerging from hand
+      const coil = new THREE.Mesh(new THREE.TorusGeometry(0.45, 0.1, 10, 20), wireMat);
+      coil.position.set(0, -0.35, 0.35);
+      coil.rotation.y = Math.PI / 2;
+      // Straight lead into glowing plug head
+      const lead = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 1.45, 10), wireMat);
+      lead.position.set(0, -0.95, 0.05);
+      const plugBody = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.62, 0.36), headMat);
+      plugBody.position.set(0, -1.78, 0.05);
+      const plugRing = new THREE.Mesh(new THREE.BoxGeometry(0.52, 0.16, 0.42), ringMat);
+      plugRing.position.set(0, -1.52, 0.05);
+      const prongL = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.34, 0.1), headMat);
+      prongL.position.set(-0.12, -2.22, 0.05);
+      const prongR = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.34, 0.1), headMat);
+      prongR.position.set(0.12, -2.22, 0.05);
+      g.add(coil, lead, plugBody, plugRing, prongL, prongR);
+      g.position.set(0, -0.15, 0.25);
+      hand.add(g);
     }
     const blob = contactShadow(3.4, a.contactShadow ?? 0.7);
     blob.position.set(a.pos[0], 0.02, a.pos[1]);
@@ -76,7 +186,58 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       }
       return [x, z, dist, a.yaw !== undefined ? THREE.MathUtils.degToRad(a.yaw) : head];
     };
-    return { av, a, at, blob, path };
+    // Optional floating 3D battery percentage hologram above head
+    let battObj: { mesh: THREE.Mesh; draw: (pct: number, local: number) => void } | null = null;
+    if (a.battery !== undefined || (a.batteries && a.batteries.length > 0)) {
+      const bCanvas = document.createElement("canvas");
+      bCanvas.width = 256; bCanvas.height = 112;
+      const bCtx = bCanvas.getContext("2d")!;
+      const bTex = new THREE.CanvasTexture(bCanvas);
+      bTex.colorSpace = THREE.SRGBColorSpace;
+      const bMat = new THREE.MeshBasicMaterial({ map: bTex, transparent: true, depthWrite: false, side: THREE.DoubleSide });
+      const bMesh = new THREE.Mesh(new THREE.PlaneGeometry(2.65, 1.16), bMat);
+      scene.add(bMesh);
+      let lastKey = "";
+      const draw = (pct: number, local: number) => {
+        const p = Math.max(0, Math.min(100, Math.round(pct)));
+        const blinkOff = p <= 4 && Math.floor(local / 6) % 2 === 1;
+        const key = `${p}_${blinkOff ? 1 : 0}`;
+        if (key === lastKey) return;
+        lastKey = key;
+        const col = p >= 50 ? "#22c55e" : p > 10 ? "#facc15" : "#ef4444";
+        const glow = p >= 50 ? "rgba(34,197,94,0.45)" : p > 10 ? "rgba(250,204,21,0.45)" : "rgba(239,68,68,0.65)";
+        bCtx.clearRect(0, 0, 256, 112);
+        // Dark rounded pill background
+        bCtx.fillStyle = "rgba(10,14,24,0.88)";
+        bCtx.strokeStyle = blinkOff ? "#7f1d1d" : col;
+        bCtx.lineWidth = 6;
+        bCtx.beginPath();
+        bCtx.roundRect(8, 12, 224, 88, 18);
+        bCtx.fill();
+        bCtx.stroke();
+        // Battery cap nub
+        bCtx.fillStyle = blinkOff ? "#7f1d1d" : col;
+        bCtx.fillRect(234, 38, 14, 36);
+        // Fill bar
+        const fillW = Math.max(10, Math.round((p / 100) * 196));
+        bCtx.fillStyle = blinkOff ? "rgba(239,68,68,0.22)" : glow;
+        bCtx.fillRect(22, 26, 196, 60);
+        bCtx.fillStyle = blinkOff ? "#991b1b" : col;
+        bCtx.fillRect(22, 26, fillW, 60);
+        // Crisp bold percentage text
+        bCtx.font = "900 44px sans-serif";
+        bCtx.textAlign = "center";
+        bCtx.textBaseline = "middle";
+        bCtx.lineWidth = 7;
+        bCtx.strokeStyle = "rgba(0,0,0,0.85)";
+        bCtx.strokeText(`${p}%`, 120, 58);
+        bCtx.fillStyle = "#ffffff";
+        bCtx.fillText(`${p}%`, 120, 58);
+        bTex.needsUpdate = true;
+      };
+      battObj = { mesh: bMesh, draw };
+    }
+    return { av, a, at, blob, path, battObj };
   });
   const seed = index * 7919 + 13;
   const fx = (spec.vfx ?? []).map((v, k) => {
@@ -91,7 +252,7 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
     return built;
   });
   const update = (local: number) => {
-    actors.forEach(({ av, a, at, blob, path }, ai) => {
+    actors.forEach(({ av, a, at, blob, path, battObj }, ai) => {
       const [x, z, dist, heading] = at(local);
       let sc = a.scale ?? 1;
       if (a.scales && a.scales.length > 0) {
@@ -125,6 +286,27 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       const period = 78 + Math.floor(hash01(ai * 17 + 3, seed) * 44), off = Math.floor(hash01(ai * 29 + 11, seed) * period);
       const blink = a.blink !== false && ((k + off) % period) < 3;
       av.setPose(pose);
+      if (battObj) {
+        let pct = a.battery ?? 100;
+        if (a.batteries && a.batteries.length > 0) {
+          const ks = a.batteries;
+          if (local <= ks[0].f) pct = ks[0].v;
+          else if (local >= ks[ks.length - 1].f) pct = ks[ks.length - 1].v;
+          else {
+            for (let i = 1; i < ks.length; i++) {
+              if (local <= ks[i].f) {
+                const p = ks[i - 1], q = ks[i];
+                const u = q.f === p.f ? 1 : (local - p.f) / (q.f - p.f);
+                pct = p.v + (q.v - p.v) * u;
+                break;
+              }
+            }
+          }
+        }
+        battObj.draw(pct, local);
+        battObj.mesh.position.set(x, yo + 6.95 * sc + Math.sin(local * 0.1 + ai) * 0.08, z);
+        battObj.mesh.lookAt(camera.position);
+      }
       av.setExpression(a.faces?.length ? evalStep(a.faces, k) : "neutralTalk", mouth || blink || a.look ? { mouth, blink, look: a.look } : undefined);
     });
     evalCamera(camera, spec.camera, local, seed);

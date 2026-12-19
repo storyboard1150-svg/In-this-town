@@ -1,0 +1,151 @@
+[
+ {
+  "f": 6,
+  "end": 108,
+  "kind": "stat",
+  "color": "cyan",
+  "label": "BATTERY TOWN",
+  "title": "1% = LIFESPAN",
+  "sub": "DON'T HIT ZERO"
+ },
+ {
+  "f": 126,
+  "end": 225,
+  "kind": "stat",
+  "color": "green",
+  "label": "SOLAR CHARGER",
+  "title": "100% FULL POWER",
+  "sub": "RICH CITIZENS"
+ },
+ {
+  "f": 252,
+  "end": 306,
+  "kind": "badge",
+  "color": "red",
+  "title": "\u26a0\ufe0f < 10% DANGER",
+  "x": 50,
+  "y": 24
+ },
+ {
+  "f": 318,
+  "end": 414,
+  "kind": "counter",
+  "color": "gold",
+  "label": "MY BATTERY",
+  "title": "11%",
+  "countFrom": 14,
+  "countTo": 11,
+  "countPrefix": "",
+  "countSuffix": "%"
+ },
+ {
+  "f": 468,
+  "end": 558,
+  "kind": "system",
+  "color": "red",
+  "label": "ENTERING",
+  "title": "DEAD ZONE",
+  "sub": "3x FASTER DRAIN"
+ },
+ {
+  "f": 576,
+  "end": 672,
+  "kind": "badge",
+  "color": "red",
+  "title": "\ud83d\udd0b KID: 1%",
+  "x": 50,
+  "y": 24
+ },
+ {
+  "f": 678,
+  "end": 744,
+  "kind": "system",
+  "color": "gold",
+  "label": "TOWN RULE #1",
+  "title": "NEVER SHARE",
+  "sub": "YOUR CHARGE"
+ },
+ {
+  "f": 756,
+  "end": 810,
+  "kind": "badge",
+  "color": "cyan",
+  "title": "\u26a1 CABLE LINKED",
+  "x": 50,
+  "y": 24
+ },
+ {
+  "f": 810,
+  "end": 858,
+  "kind": "bar",
+  "color": "red",
+  "label": "HERO BATTERY",
+  "title": "10% \u2192 4%",
+  "barFrom": 80,
+  "barTo": 22
+ },
+ {
+  "f": 816,
+  "end": 834,
+  "kind": "popNum",
+  "color": "red",
+  "title": "-4%",
+  "x": 28,
+  "y": 42
+ },
+ {
+  "f": 837,
+  "end": 858,
+  "kind": "popNum",
+  "color": "red",
+  "title": "-2%",
+  "x": 32,
+  "y": 38
+ },
+ {
+  "f": 894,
+  "end": 951,
+  "kind": "bar",
+  "color": "green",
+  "label": "KID BATTERY",
+  "title": "1% \u2192 52% SAFE",
+  "barFrom": 6,
+  "barTo": 56
+ },
+ {
+  "f": 912,
+  "end": 942,
+  "kind": "popNum",
+  "color": "green",
+  "title": "+51%!",
+  "x": 68,
+  "y": 42
+ },
+ {
+  "f": 1002,
+  "end": 1050,
+  "kind": "badge",
+  "color": "red",
+  "title": "\u26a0\ufe0f 2% LEFT",
+  "x": 50,
+  "y": 24
+ },
+ {
+  "f": 1053,
+  "end": 1128,
+  "kind": "system",
+  "color": "red",
+  "label": "SYSTEM ALERT",
+  "title": "CRITICAL: 2%",
+  "sub": "SHUTTING DOWN IN 10s"
+ },
+ {
+  "f": 1188,
+  "end": 1269,
+  "kind": "stat",
+  "color": "gold",
+  "label": "MYSTERY ITEM",
+  "title": "GOLDEN CABLE",
+  "sub": "PART 2 COMING"
+ }
+]
